@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>So sánh 43 thành: KOEI 1995 vs ROTK-Claude vs ROTK-Gemini</title>
+<style>
+:root {
+  color-scheme: light;
+  --ink: #24201b;
+  --dim: #6d6459;
+  --paper: #f5f1ea;
+  --card: #fdfbf7;
+  --line: #d9d0c3;
+  --red: #9c2f22;
+  --navy: #0e2240;
+  --gold-ink: #855d12;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+main, header { max-width: 1520px; margin: auto; padding: 0 24px; }
+h1 { font: 600 32px/1.2 Georgia, serif; margin: 32px 0 8px; text-wrap: balance; }
+header p { max-width: 78ch; margin: 6px 0; color: var(--dim); }
+header .note { color: var(--ink); background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--navy); padding: 10px 14px; border-radius: 6px; margin: 14px 0 18px; max-width: 90ch; }
+.bar {
+  position: sticky; top: 0; z-index: 20;
+  background: rgba(245, 241, 234, 0.96);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(8px);
+}
+.bar div {
+  max-width: 1520px; margin: auto;
+  padding: 10px 24px;
+  display: flex; gap: 8px; overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+button {
+  font: inherit; font-size: 15px; min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--line); background: #fff; color: var(--ink);
+  border-radius: 8px; white-space: nowrap; cursor: pointer;
+}
+button[aria-pressed="true"] { background: var(--navy); color: #fff; border-color: var(--navy); }
+button:focus-visible, a:focus-visible, img[data-zoom]:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+nav {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 0 14px;
+  margin: 18px 0 8px;
+}
+nav a {
+  color: var(--ink); text-decoration: none;
+  padding: 9px 0; border-bottom: 1px solid var(--line);
+  font-size: 15px;
+}
+nav a:hover { color: var(--red); }
+section { padding: 30px 0 26px; border-bottom: 1px solid var(--line); }
+h2 { font: 600 24px/1.25 Georgia, serif; margin: 0; }
+h2 b { color: var(--red); font-weight: 700; margin-right: 6px; }
+h2 span { font: 15px -apple-system, sans-serif; color: var(--dim); margin-left: 8px; }
+section > p { margin: 4px 0 14px; color: var(--dim); }
+.trio {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+figure {
+  margin: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.badge {
+  align-self: flex-start;
+  font-size: 12px; font-weight: 700; letter-spacing: 0.02em;
+  padding: 2px 8px; border-radius: 4px;
+}
+.b-koei { background: #e9e0d0; color: #5b3b14; }
+.b-claude { background: #e2e8f2; color: #0e2240; }
+.b-gemini { background: #f3ebd6; color: #855d12; }
+img {
+  display: block; width: 100%;
+  aspect-ratio: 16/9; object-fit: contain;
+  background: #ddd4c6; border-radius: 4px;
+  cursor: zoom-in;
+}
+figcaption { font-size: 13px; color: var(--dim); }
+[hidden] { display: none !important; }
+.lightbox {
+  position: fixed; inset: 0; z-index: 100;
+  background: rgba(14, 20, 30, 0.92);
+  display: none; align-items: center; justify-content: center;
+  flex-direction: column; gap: 12px;
+  padding: 18px env(safe-area-inset-right) calc(18px + env(safe-area-inset-bottom)) env(safe-area-inset-left);
+}
+.lightbox.open { display: flex; }
+.lightbox img {
+  max-width: 96vw; max-height: 82dvh;
+  width: auto; height: auto;
+  aspect-ratio: auto; background: transparent;
+  cursor: zoom-out;
+}
+.lightbox p { color: #f5f1ea; margin: 0; font-size: 15px; text-align: center; }
+.lightbox button { background: rgba(255,255,255,0.14); color: #fff; border-color: rgba(255,255,255,0.35); }
+@media (max-width: 820px) {
+  .trio { grid-template-columns: 1fr; }
+  main, header { padding: 0 14px; }
+  .bar div { padding: 8px 14px; }
+  h1 { font-size: 25px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>43 thành: KOEI 1995 vs ROTK-Claude vs ROTK-Gemini</h1>
+  <p>Mỗi thành đặt cạnh nhau theo đúng 3 cột: <strong>KOEI 1995 Gốc</strong> · <strong>ROTK-Claude</strong> · <strong>ROTK-Gemini</strong>. Chạm vào bất kỳ ảnh nào để phóng to toàn màn hình.</p>
+  <div class="note">
+    <strong>Ghi chú:</strong> Trang lưu ngoài kho git <code>ROTK-Gemini</code> để tách bạch bản quyền ảnh quét KOEI 1995. Ảnh <strong>ROTK-Gemini</strong> là bản mới xuất ngày 24/12/2026 (0 kho lương, 0 phủ đường).
+  </div>
+</header>
+<div class="bar">
+  <div>
+    <button data-f="" aria-pressed="true">Tất cả 43</button>
+    <button data-f="dinh" aria-pressed="false">Có đình 13</button>
+    <button data-f="nho" aria-pressed="false">Khối cổng không đình 12</button>
+    <button data-f="thang" aria-pressed="false">Tường thẳng 18</button>
+  </div>
+</div>
+<main>
+  <nav aria-label="Danh sách thành">
+    <a href="#t1" data-k="thang">1 Tây Lương</a>
+<a href="#t2" data-k="thang">2 An Định</a>
+<a href="#t3" data-k="thang">3 Thiên Thủy</a>
+<a href="#t4" data-k="dinh">4 Hạ Biện</a>
+<a href="#t5" data-k="thang">5 Tương Bình</a>
+<a href="#t6" data-k="nho">6 Bắc Bình</a>
+<a href="#t7" data-k="thang">7 Đại Huyện</a>
+<a href="#t8" data-k="thang">8 Tấn Dương</a>
+<a href="#t9" data-k="dinh">9 Nam Bì</a>
+<a href="#t10" data-k="thang">10 Nghiệp Thành</a>
+<a href="#t11" data-k="thang">11 Bình Nguyên</a>
+<a href="#t12" data-k="nho">12 Bắc Hải</a>
+<a href="#t13" data-k="thang">13 Hoằng Nông</a>
+<a href="#t14" data-k="dinh">14 Trường An</a>
+<a href="#t15" data-k="dinh">15 Lạc Dương</a>
+<a href="#t16" data-k="thang">16 Bộc Dương</a>
+<a href="#t17" data-k="nho">17 Trần Lưu</a>
+<a href="#t18" data-k="thang">18 Từ Châu</a>
+<a href="#t19" data-k="dinh">19 Hứa Xương</a>
+<a href="#t20" data-k="nho">20 Tiêu Huyện</a>
+<a href="#t21" data-k="thang">21 Hạ Bì</a>
+<a href="#t22" data-k="thang">22 Nhữ Nam</a>
+<a href="#t23" data-k="nho">23 Thọ Xuân</a>
+<a href="#t24" data-k="nho">24 Lư Giang</a>
+<a href="#t25" data-k="dinh">25 Kiến Nghiệp</a>
+<a href="#t26" data-k="nho">26 Ngô Quận</a>
+<a href="#t27" data-k="thang">27 Cối Kê</a>
+<a href="#t28" data-k="thang">28 Sài Tang</a>
+<a href="#t29" data-k="dinh">29 Uyển Thành</a>
+<a href="#t30" data-k="dinh">30 Tân Dã</a>
+<a href="#t31" data-k="dinh">31 Tương Dương</a>
+<a href="#t32" data-k="nho">32 Giang Hạ</a>
+<a href="#t33" data-k="dinh">33 Giang Lăng</a>
+<a href="#t34" data-k="dinh">34 Trường Sa</a>
+<a href="#t35" data-k="nho">35 Vũ Lăng</a>
+<a href="#t36" data-k="nho">36 Linh Lăng</a>
+<a href="#t37" data-k="nho">37 Quế Dương</a>
+<a href="#t38" data-k="thang">38 Hán Trung</a>
+<a href="#t39" data-k="dinh">39 Thượng Dung</a>
+<a href="#t40" data-k="thang">40 Vĩnh An</a>
+<a href="#t41" data-k="nho">41 Tử Đồng</a>
+<a href="#t42" data-k="thang">42 Giang Châu</a>
+<a href="#t43" data-k="dinh">43 Thành Đô</a>
+  </nav>
+  <section id="t1" data-k="thang">
+  <h2><b>1</b> Tây Lương <span>西涼 · Xi Liang</span></h2>
+  <p>Tường thẳng, không có khối nhô.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_01.jpg" alt="1 Tây Lương 西涼 · Xi Liang — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_01.jpg" alt="1 Tây Lương 西涼 · Xi Liang — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_01.jpg" alt="1 Tây Lương 西涼 · Xi Liang — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t2" data-k="thang">
+  <h2><b>2</b> An Định <span>安定 · An Ding</span></h2>
+  <p>Tường thẳng, không có khối nhô.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_02.jpg" alt="2 An Định 安定 · An Ding — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_02.jpg" alt="2 An Định 安定 · An Ding — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_02.jpg" alt="2 An Định 安定 · An Ding — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t3" data-k="thang">
+  <h2><b>3</b> Thiên Thủy <span>天水 · Tian Shui</span></h2>
+  <p>Tường thẳng, không có khối nhô.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_03.jpg" alt="3 Thiên Thủy 天水 · Tian Shui — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_03.jpg" alt="3 Thiên Thủy 天水 · Tian Shui — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_03.jpg" alt="3 Thiên Thủy 天水 · Tian Shui — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t4" data-k="dinh">
+  <h2><b>4</b> Hạ Biện <span>下弁 · Xia Bian</span></h2>
+  <p>Khối cổng có đình một tầng, cao bằng tường hai bên.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_04.jpg" alt="4 Hạ Biện 下弁 · Xia Bian — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_04.jpg" alt="4 Hạ Biện 下弁 · Xia Bian — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_04.jpg" alt="4 Hạ Biện 下弁 · Xia Bian — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t5" data-k="thang">
+  <h2><b>5</b> Tương Bình <span>襄平 · Xiang Ping</span></h2>
+  <p>Tường thẳng, không có khối nhô.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_05.jpg" alt="5 Tương Bình 襄平 · Xiang Ping — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_05.jpg" alt="5 Tương Bình 襄平 · Xiang Ping — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_05.jpg" alt="5 Tương Bình 襄平 · Xiang Ping — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t6" data-k="nho">
+  <h2><b>6</b> Bắc Bình <span>北平 · Bei Ping</span></h2>
+  <p>Khối cổng không có đình, cao bằng tường hai bên, dài thêm 40% theo góp ý.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_06.jpg" alt="6 Bắc Bình 北平 · Bei Ping — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_06.jpg" alt="6 Bắc Bình 北平 · Bei Ping — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_06.jpg" alt="6 Bắc Bình 北平 · Bei Ping — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t7" data-k="thang">
+  <h2><b>7</b> Đại Huyện <span>代県 · Dai Xian</span></h2>
+  <p>Tường thẳng, không có khối nhô.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_07.jpg" alt="7 Đại Huyện 代県 · Dai Xian — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_07.jpg" alt="7 Đại Huyện 代県 · Dai Xian — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_07.jpg" alt="7 Đại Huyện 代県 · Dai Xian — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t8" data-k="thang">
+  <h2><b>8</b> Tấn Dương <span>晋陽 · Jin Yang</span></h2>
+  <p>Tường thẳng, không có khối nhô.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_08.jpg" alt="8 Tấn Dương 晋陽 · Jin Yang — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_08.jpg" alt="8 Tấn Dương 晋陽 · Jin Yang — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_08.jpg" alt="8 Tấn Dương 晋陽 · Jin Yang — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t9" data-k="dinh">
+  <h2><b>9</b> Nam Bì <span>南皮 · Nan Pi</span></h2>
+  <p>Khối cổng có đình một tầng, cao hơn tường hai bên, có bậc thang ở giữa mỗi đầu.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_09.jpg" alt="9 Nam Bì 南皮 · Nan Pi — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_09.jpg" alt="9 Nam Bì 南皮 · Nan Pi — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_09.jpg" alt="9 Nam Bì 南皮 · Nan Pi — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t10" data-k="thang">
+  <h2><b>10</b> Nghiệp Thành <span>鄴 · Ye</span></h2>
+  <p>Tường thẳng, không có khối nhô.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_10.jpg" alt="10 Nghiệp Thành 鄴 · Ye — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_10.jpg" alt="10 Nghiệp Thành 鄴 · Ye — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_10.jpg" alt="10 Nghiệp Thành 鄴 · Ye — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t11" data-k="thang">
+  <h2><b>11</b> Bình Nguyên <span>平原 · Ping Yuan</span></h2>
+  <p>Tường thẳng, không có khối nhô.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_11.jpg" alt="11 Bình Nguyên 平原 · Ping Yuan — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_11.jpg" alt="11 Bình Nguyên 平原 · Ping Yuan — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_11.jpg" alt="11 Bình Nguyên 平原 · Ping Yuan — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t12" data-k="nho">
+  <h2><b>12</b> Bắc Hải <span>北海 · Bei Hai</span></h2>
+  <p>Khối cổng không có đình, cao bằng tường hai bên, dài thêm 40% theo góp ý.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_12.jpg" alt="12 Bắc Hải 北海 · Bei Hai — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_12.jpg" alt="12 Bắc Hải 北海 · Bei Hai — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_12.jpg" alt="12 Bắc Hải 北海 · Bei Hai — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t13" data-k="thang">
+  <h2><b>13</b> Hoằng Nông <span>弘農 · Hong Nong</span></h2>
+  <p>Tường thẳng, không có khối nhô.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_13.jpg" alt="13 Hoằng Nông 弘農 · Hong Nong — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_13.jpg" alt="13 Hoằng Nông 弘農 · Hong Nong — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_13.jpg" alt="13 Hoằng Nông 弘農 · Hong Nong — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t14" data-k="dinh">
+  <h2><b>14</b> Trường An <span>長安 · Chang An</span></h2>
+  <p>Khối cổng có đình hai tầng, cao hơn tường hai bên, có bậc thang ở giữa mỗi đầu.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_14.jpg" alt="14 Trường An 長安 · Chang An — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_14.jpg" alt="14 Trường An 長安 · Chang An — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_14.jpg" alt="14 Trường An 長安 · Chang An — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t15" data-k="dinh">
+  <h2><b>15</b> Lạc Dương <span>洛陽 · Luo Yang</span></h2>
+  <p>Khối cổng có đình hai tầng, cao hơn tường hai bên, có bậc thang ở giữa mỗi đầu.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_15.jpg" alt="15 Lạc Dương 洛陽 · Luo Yang — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_15.jpg" alt="15 Lạc Dương 洛陽 · Luo Yang — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_15.jpg" alt="15 Lạc Dương 洛陽 · Luo Yang — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t16" data-k="thang">
+  <h2><b>16</b> Bộc Dương <span>濮陽 · Pu Yang</span></h2>
+  <p>Tường thẳng, không có khối nhô.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_16.jpg" alt="16 Bộc Dương 濮陽 · Pu Yang — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_16.jpg" alt="16 Bộc Dương 濮陽 · Pu Yang — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_16.jpg" alt="16 Bộc Dương 濮陽 · Pu Yang — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t17" data-k="nho">
+  <h2><b>17</b> Trần Lưu <span>陳留 · Chen Liu</span></h2>
+  <p>Khối cổng không có đình, cao bằng tường hai bên, dài thêm 40% theo góp ý.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_17.jpg" alt="17 Trần Lưu 陳留 · Chen Liu — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_17.jpg" alt="17 Trần Lưu 陳留 · Chen Liu — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_17.jpg" alt="17 Trần Lưu 陳留 · Chen Liu — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t18" data-k="thang">
+  <h2><b>18</b> Từ Châu <span>徐州 · Xu Zhou</span></h2>
+  <p>Tường thẳng, không có khối nhô.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_18.jpg" alt="18 Từ Châu 徐州 · Xu Zhou — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_18.jpg" alt="18 Từ Châu 徐州 · Xu Zhou — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_18.jpg" alt="18 Từ Châu 徐州 · Xu Zhou — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t19" data-k="dinh">
+  <h2><b>19</b> Hứa Xương <span>許昌 · Xu Chang</span></h2>
+  <p>Khối cổng có đình hai tầng, cao hơn tường hai bên, có bậc thang ở giữa mỗi đầu.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_19.jpg" alt="19 Hứa Xương 許昌 · Xu Chang — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_19.jpg" alt="19 Hứa Xương 許昌 · Xu Chang — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_19.jpg" alt="19 Hứa Xương 許昌 · Xu Chang — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t20" data-k="nho">
+  <h2><b>20</b> Tiêu Huyện <span>譙 · Qiao</span></h2>
+  <p>Khối cổng không có đình, cao bằng tường hai bên, dài thêm 40% theo góp ý.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_20.jpg" alt="20 Tiêu Huyện 譙 · Qiao — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_20.jpg" alt="20 Tiêu Huyện 譙 · Qiao — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_20.jpg" alt="20 Tiêu Huyện 譙 · Qiao — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t21" data-k="thang">
+  <h2><b>21</b> Hạ Bì <span>下邳 · Xia Pi</span></h2>
+  <p>Tường thẳng, không có khối nhô.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_21.jpg" alt="21 Hạ Bì 下邳 · Xia Pi — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_21.jpg" alt="21 Hạ Bì 下邳 · Xia Pi — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_21.jpg" alt="21 Hạ Bì 下邳 · Xia Pi — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t22" data-k="thang">
+  <h2><b>22</b> Nhữ Nam <span>汝南 · Ru Nan</span></h2>
+  <p>Tường thẳng, không có khối nhô.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_22.jpg" alt="22 Nhữ Nam 汝南 · Ru Nan — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_22.jpg" alt="22 Nhữ Nam 汝南 · Ru Nan — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_22.jpg" alt="22 Nhữ Nam 汝南 · Ru Nan — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t23" data-k="nho">
+  <h2><b>23</b> Thọ Xuân <span>寿春 · Shou Chun</span></h2>
+  <p>Khối cổng không có đình, cao bằng tường hai bên, dài thêm 40% theo góp ý.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_23.jpg" alt="23 Thọ Xuân 寿春 · Shou Chun — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_23.jpg" alt="23 Thọ Xuân 寿春 · Shou Chun — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_23.jpg" alt="23 Thọ Xuân 寿春 · Shou Chun — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t24" data-k="nho">
+  <h2><b>24</b> Lư Giang <span>廬江 · Lu Jiang</span></h2>
+  <p>Khối cổng không có đình, cao hơn tường hai bên, có bậc thang ở giữa mỗi đầu.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_24.jpg" alt="24 Lư Giang 廬江 · Lu Jiang — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_24.jpg" alt="24 Lư Giang 廬江 · Lu Jiang — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_24.jpg" alt="24 Lư Giang 廬江 · Lu Jiang — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t25" data-k="dinh">
+  <h2><b>25</b> Kiến Nghiệp <span>建業 · Jian Ye</span></h2>
+  <p>Khối cổng có đình hai tầng, cao hơn tường hai bên, có bậc thang ở giữa mỗi đầu.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_25.jpg" alt="25 Kiến Nghiệp 建業 · Jian Ye — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_25.jpg" alt="25 Kiến Nghiệp 建業 · Jian Ye — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_25.jpg" alt="25 Kiến Nghiệp 建業 · Jian Ye — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t26" data-k="nho">
+  <h2><b>26</b> Ngô Quận <span>呉 · Wu</span></h2>
+  <p>Khối cổng không có đình, cao hơn tường hai bên, có bậc thang ở giữa mỗi đầu.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_26.jpg" alt="26 Ngô Quận 呉 · Wu — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_26.jpg" alt="26 Ngô Quận 呉 · Wu — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_26.jpg" alt="26 Ngô Quận 呉 · Wu — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t27" data-k="thang">
+  <h2><b>27</b> Cối Kê <span>会稽 · Hui Ji</span></h2>
+  <p>Tường thẳng, không có khối nhô.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_27.jpg" alt="27 Cối Kê 会稽 · Hui Ji — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_27.jpg" alt="27 Cối Kê 会稽 · Hui Ji — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_27.jpg" alt="27 Cối Kê 会稽 · Hui Ji — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t28" data-k="thang">
+  <h2><b>28</b> Sài Tang <span>柴桑 · Chai Sang</span></h2>
+  <p>Tường thẳng, không có khối nhô.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_28.jpg" alt="28 Sài Tang 柴桑 · Chai Sang — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_28.jpg" alt="28 Sài Tang 柴桑 · Chai Sang — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_28.jpg" alt="28 Sài Tang 柴桑 · Chai Sang — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t29" data-k="dinh">
+  <h2><b>29</b> Uyển Thành <span>宛 · Wan</span></h2>
+  <p>Khối cổng có đình một tầng, cao hơn tường hai bên, có bậc thang ở giữa mỗi đầu.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_29.jpg" alt="29 Uyển Thành 宛 · Wan — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_29.jpg" alt="29 Uyển Thành 宛 · Wan — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_29.jpg" alt="29 Uyển Thành 宛 · Wan — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t30" data-k="dinh">
+  <h2><b>30</b> Tân Dã <span>新野 · Xin Ye</span></h2>
+  <p>Khối cổng có đình một tầng, cao hơn tường hai bên, có bậc thang ở giữa mỗi đầu.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_30.jpg" alt="30 Tân Dã 新野 · Xin Ye — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_30.jpg" alt="30 Tân Dã 新野 · Xin Ye — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_30.jpg" alt="30 Tân Dã 新野 · Xin Ye — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t31" data-k="dinh">
+  <h2><b>31</b> Tương Dương <span>襄陽 · Xiang Yang</span></h2>
+  <p>Khối cổng có đình hai tầng, cao bằng tường hai bên.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_31.jpg" alt="31 Tương Dương 襄陽 · Xiang Yang — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_31.jpg" alt="31 Tương Dương 襄陽 · Xiang Yang — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_31.jpg" alt="31 Tương Dương 襄陽 · Xiang Yang — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t32" data-k="nho">
+  <h2><b>32</b> Giang Hạ <span>江夏 · Jiang Xia</span></h2>
+  <p>Khối cổng không có đình, cao bằng tường hai bên, dài thêm 40% theo góp ý.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_32.jpg" alt="32 Giang Hạ 江夏 · Jiang Xia — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_32.jpg" alt="32 Giang Hạ 江夏 · Jiang Xia — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_32.jpg" alt="32 Giang Hạ 江夏 · Jiang Xia — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t33" data-k="dinh">
+  <h2><b>33</b> Giang Lăng <span>江陵 · Jiang Ling</span></h2>
+  <p>Khối cổng có đình hai tầng, cao hơn tường hai bên, có bậc thang ở giữa mỗi đầu.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_33.jpg" alt="33 Giang Lăng 江陵 · Jiang Ling — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_33.jpg" alt="33 Giang Lăng 江陵 · Jiang Ling — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_33.jpg" alt="33 Giang Lăng 江陵 · Jiang Ling — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t34" data-k="dinh">
+  <h2><b>34</b> Trường Sa <span>長沙 · Chang Sha</span></h2>
+  <p>Khối cổng có đình một tầng, cao hơn tường hai bên, có bậc thang ở giữa mỗi đầu.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_34.jpg" alt="34 Trường Sa 長沙 · Chang Sha — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_34.jpg" alt="34 Trường Sa 長沙 · Chang Sha — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_34.jpg" alt="34 Trường Sa 長沙 · Chang Sha — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t35" data-k="nho">
+  <h2><b>35</b> Vũ Lăng <span>武陵 · Wu Ling</span></h2>
+  <p>Khối cổng không có đình, cao bằng tường hai bên, dài thêm 40% theo góp ý.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_35.jpg" alt="35 Vũ Lăng 武陵 · Wu Ling — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_35.jpg" alt="35 Vũ Lăng 武陵 · Wu Ling — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_35.jpg" alt="35 Vũ Lăng 武陵 · Wu Ling — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t36" data-k="nho">
+  <h2><b>36</b> Linh Lăng <span>零陵 · Ling Ling</span></h2>
+  <p>Khối cổng không có đình, cao bằng tường hai bên, dài thêm 40% theo góp ý.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_36.jpg" alt="36 Linh Lăng 零陵 · Ling Ling — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_36.jpg" alt="36 Linh Lăng 零陵 · Ling Ling — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_36.jpg" alt="36 Linh Lăng 零陵 · Ling Ling — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t37" data-k="nho">
+  <h2><b>37</b> Quế Dương <span>桂陽 · Gui Yang</span></h2>
+  <p>Khối cổng không có đình, cao bằng tường hai bên, dài thêm 40% theo góp ý.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_37.jpg" alt="37 Quế Dương 桂陽 · Gui Yang — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_37.jpg" alt="37 Quế Dương 桂陽 · Gui Yang — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_37.jpg" alt="37 Quế Dương 桂陽 · Gui Yang — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t38" data-k="thang">
+  <h2><b>38</b> Hán Trung <span>漢中 · Han Zhong</span></h2>
+  <p>Tường thẳng, không có khối nhô.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_38.jpg" alt="38 Hán Trung 漢中 · Han Zhong — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_38.jpg" alt="38 Hán Trung 漢中 · Han Zhong — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_38.jpg" alt="38 Hán Trung 漢中 · Han Zhong — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t39" data-k="dinh">
+  <h2><b>39</b> Thượng Dung <span>上庸 · Shang Yong</span></h2>
+  <p>Khối cổng có đình một tầng, cao bằng tường hai bên.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_39.jpg" alt="39 Thượng Dung 上庸 · Shang Yong — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_39.jpg" alt="39 Thượng Dung 上庸 · Shang Yong — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_39.jpg" alt="39 Thượng Dung 上庸 · Shang Yong — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t40" data-k="thang">
+  <h2><b>40</b> Vĩnh An <span>永安 · Yong An</span></h2>
+  <p>Tường thẳng, không có khối nhô.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_40.jpg" alt="40 Vĩnh An 永安 · Yong An — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_40.jpg" alt="40 Vĩnh An 永安 · Yong An — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_40.jpg" alt="40 Vĩnh An 永安 · Yong An — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t41" data-k="nho">
+  <h2><b>41</b> Tử Đồng <span>梓潼 · Zi Tong</span></h2>
+  <p>Khối cổng không có đình, cao bằng tường hai bên, dài thêm 40% theo góp ý.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_41.jpg" alt="41 Tử Đồng 梓潼 · Zi Tong — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_41.jpg" alt="41 Tử Đồng 梓潼 · Zi Tong — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_41.jpg" alt="41 Tử Đồng 梓潼 · Zi Tong — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t42" data-k="thang">
+  <h2><b>42</b> Giang Châu <span>江州 · Jiang Zhou</span></h2>
+  <p>Tường thẳng, không có khối nhô.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_42.jpg" alt="42 Giang Châu 江州 · Jiang Zhou — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_42.jpg" alt="42 Giang Châu 江州 · Jiang Zhou — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_42.jpg" alt="42 Giang Châu 江州 · Jiang Zhou — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section><section id="t43" data-k="dinh">
+  <h2><b>43</b> Thành Đô <span>成都 · Cheng Du</span></h2>
+  <p>Khối cổng có đình hai tầng, cao bằng tường hai bên.</p>
+  <div class="trio">
+    <figure>
+      <span class="badge b-koei">KOEI 1995 Gốc</span>
+      <img loading="lazy" src="img/koei_43.jpg" alt="43 Thành Đô 成都 · Cheng Du — KOEI 1995 Gốc" data-zoom="1">
+      <figcaption>Ảnh quét sách hướng dẫn KOEI 1995 (SAN004)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-claude">ROTK-Claude</span>
+      <img loading="lazy" src="img/claude_43.jpg" alt="43 Thành Đô 成都 · Cheng Du — ROTK-Claude" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Claude (mùa Xuân/Hạ)</figcaption>
+    </figure>
+    <figure>
+      <span class="badge b-gemini">ROTK-Gemini</span>
+      <img loading="lazy" src="img/gemini_43.jpg" alt="43 Thành Đô 成都 · Cheng Du — ROTK-Gemini" data-zoom="1">
+      <figcaption>Bản dựng ROTK-Gemini (xuất mới 24/12/2026)</figcaption>
+    </figure>
+  </div>
+</section>
+</main>
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to">
+  <img id="lb-img" alt="">
+  <p id="lb-cap"></p>
+  <button type="button" id="lb-close">Đóng (Esc)</button>
+</div>
+<script>
+const btns = [...document.querySelectorAll('.bar button')];
+const items = [...document.querySelectorAll('section, nav a')];
+for (const b of btns) {
+  b.addEventListener('click', () => {
+    const f = b.dataset.f;
+    for (const x of btns) x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
+    for (const el of items) el.hidden = !!f && el.dataset.k !== f;
+  });
+}
+const lb = document.getElementById('lb');
+const lbImg = document.getElementById('lb-img');
+const lbCap = document.getElementById('lb-cap');
+const closeLb = () => { lb.classList.remove('open'); lbImg.removeAttribute('src'); };
+document.querySelectorAll('img[data-zoom]').forEach(img => {
+  img.tabIndex = 0;
+  const open = () => { lbImg.src = img.src; lbCap.textContent = img.alt; lb.classList.add('open'); };
+  img.addEventListener('click', open);
+  img.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+});
+lb.addEventListener('click', e => { if (e.target !== lbImg) closeLb(); });
+lbImg.addEventListener('click', closeLb);
+document.getElementById('lb-close').addEventListener('click', closeLb);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+</script>
+</body>
+</html>

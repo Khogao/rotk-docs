@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Tam Quốc Chí — Trung Tâm Tài Liệu &amp; So Sánh (GitHub Pages)</title>
+<style>
+  :root {
+    --navy: #0e2240;
+    --navy-2: #16325c;
+    --gold: #c9982d;
+    --gold-ink: #855d12;
+    --paper: #f8f6f0;
+    --card: #ffffff;
+    --ink: #1a2230;
+    --muted: #5a6578;
+    --border: #dfd6c3;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--paper); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Be Vietnam Pro", "Segoe UI", sans-serif; -webkit-text-size-adjust: 100%; overflow-x: hidden; }
+  header {
+    background: linear-gradient(135deg, var(--navy), var(--navy-2));
+    color: #fff;
+    padding: calc(18px + env(safe-area-inset-top)) 16px 18px;
+    border-bottom: 3px solid var(--gold);
+  }
+  header h1 { margin: 0 0 6px; font-size: 20px; letter-spacing: 0.2px; font-family: "Noto Serif", Georgia, serif; }
+  header p { margin: 0; font-size: 13px; color: #dbe4f3; line-height: 1.45; }
+  main { max-width: 920px; margin: 0 auto; padding: 14px 14px calc(36px + env(safe-area-inset-bottom)); }
+  .search-wrap { position: sticky; top: 0; z-index: 10; background: var(--paper); padding: 8px 0 10px; }
+  #q {
+    width: 100%; font-size: 16px; padding: 12px 14px; border-radius: 12px;
+    border: 1.5px solid var(--border); background: #fff; color: var(--ink); outline: none;
+  }
+  #q:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(201,152,45,0.18); }
+  .sec { margin-top: 18px; }
+  .sec h2 {
+    margin: 0 0 10px; font-size: 14px; text-transform: uppercase; letter-spacing: 0.8px;
+    color: var(--gold-ink); display: flex; align-items: center; gap: 8px;
+  }
+  .cnt { font-size: 12px; background: var(--navy); color: #fff; padding: 2px 8px; border-radius: 999px; font-variant-numeric: tabular-nums; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+  .card {
+    display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+    min-height: 64px; padding: 14px 15px; border-radius: 12px; text-decoration: none;
+    background: var(--card); border: 1px solid var(--border); color: var(--ink);
+    box-shadow: 0 1px 3px rgba(14,34,64,0.06);
+  }
+  .card:active { transform: scale(0.99); border-color: var(--gold); }
+  .card-title { font-size: 15.5px; font-weight: 700; color: var(--navy); line-height: 1.35; }
+  .card-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); word-break: break-all; }
+  .pill { flex-shrink: 0; font-size: 11px; font-weight: 700; color: var(--gold-ink); background: #f3ead3; padding: 2px 8px; border-radius: 999px; font-variant-numeric: tabular-nums; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .md-chip {
+    display: inline-flex; align-items: center; min-height: 44px; padding: 8px 12px;
+    border-radius: 10px; background: #fff; border: 1px solid var(--border);
+    color: var(--navy); text-decoration: none; font-size: 13px; font-weight: 600;
+  }
+  .empty { display: none; padding: 24px; text-align: center; color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Tam Quốc Chí · Thư Viện Tài Liệu</h1>
+  <p>Bản tổng hợp sách hướng dẫn, đối chiếu 43 thành trì (KOEI 1995 vs Claude vs Gemini), 15 màn hình GUI và sơ đồ Obsidian Canvas — tối ưu cho iPhone &amp; iPad.</p>
+</header>
+<main>
+  <div class="search-wrap">
+    <input id="q" type="search" placeholder="Tìm guide, sách 1995, so sánh thành trì, canvas..." aria-label="Tìm tài liệu" />
+  </div>
+  <section class="sec" data-sec="comparison">
+    <h2>So Sánh Đồ Họa &amp; 43 Thành Trì <span class="cnt">3</span></h2>
+    <div class="grid">
+      <a class="card" href="so_sanh_43_thanh_3_ben/index.html" data-search="so sanh 43 thanh tri 3 ben koei 1995 claude gemini">
+        <div class="card-title">So Sánh 43 Thành Trì (3 Bên): KOEI 1995 vs Claude vs Gemini</div>
+        <div class="card-meta"><span>so_sanh_43_thanh_3_ben/index.html</span><span class="pill">51 MB</span></div>
+      </a>
+      <a class="card" href="castle_comparison.html" data-search="so sanh 43 thanh tri 2 ben claude gemini">
+        <div class="card-title">So Sánh 43 Thành Trì (2 Bên): ROTK-Claude vs ROTK-Gemini</div>
+        <div class="card-meta"><span>castle_comparison.html</span><span class="pill">8.4 MB</span></div>
+      </a>
+      <a class="card" href="gui_comparison.html" data-search="so sanh 15 man hinh gui 1995 hd-2d real 3d">
+        <div class="card-title">Toàn Bộ 15 Màn Hình GUI — 1995 Gốc vs macOS HD-2D &amp; Real 3D</div>
+        <div class="card-meta"><span>gui_comparison.html</span><span class="pill">9.3 MB</span></div>
+      </a>
+    </div>
+  </section>
+  <section class="sec" data-sec="guide">
+    <h2>Cẩm Nang &amp; Sách Hướng Dẫn <span class="cnt">4</span></h2>
+    <div class="grid">
+      <a class="card" href="game_guide/rotk_gemini_2026_guide.html" data-search="tam quoc chi sach huong dan toan tap ban moi remastered">
+        <div class="card-title">Tam Quốc Chí — Sách Hướng Dẫn Toàn Tập (Bản Mới Remastered)</div>
+        <div class="card-meta"><span>game_guide/rotk_gemini_2026_guide.html</span><span class="pill">10.4 MB</span></div>
+      </a>
+      <a class="card" href="game_guide/koei_1995_guide_remake.html" data-search="koei 1995 guide remake cam nang goc">
+        <div class="card-title">三國志IV 超級攻略集 1995 (Remastered) · Cẩm Nang Gốc KOEI</div>
+        <div class="card-meta"><span>game_guide/koei_1995_guide_remake.html</span><span class="pill">11.6 MB</span></div>
+      </a>
+      <a class="card" href="game_guide/san004s_1995_book_remastered.html" data-search="san004s 1995 275 trang phuc dung sach in">
+        <div class="card-title">三國志IV 超級攻略集 (1995) — Trọn Bộ 275 Trang Phục Dựng Sách In</div>
+        <div class="card-meta"><span>game_guide/san004s_1995_book_remastered.html</span><span class="pill">28.9 MB</span></div>
+      </a>
+      <a class="card" href="game_guide/san004s_1995_ocr_scan_remaster.html" data-search="san004s 1995 scan mau ocr tai nguyen hd">
+        <div class="card-title">SAN004s (1995) — Bản Phục Dựng Scan Màu + OCR + Tài Nguyên HD</div>
+        <div class="card-meta"><span>game_guide/san004s_1995_ocr_scan_remaster.html</span><span class="pill">25.0 MB</span></div>
+      </a>
+    </div>
+  </section>
+  <section class="sec" data-sec="canvas">
+    <h2>Obsidian Canvas &amp; Sơ Đồ Gameplay <span class="cnt">1</span></h2>
+    <div class="grid">
+      <a class="card" href="ROTK4_1995_Complete_Gameplay_Architecture.canvas" download data-search="obsidian canvas gameplay architecture 1995">
+        <div class="card-title">ROTK4 1995 Complete Gameplay Architecture (.canvas)</div>
+        <div class="card-meta"><span>48 nodes · 53 edges (tải về mở trong Obsidian)</span><span class="pill">26 KB</span></div>
+      </a>
+    </div>
+  </section>
+  <section class="sec">
+    <h2>Tài Liệu Markdown <span class="cnt">5</span></h2>
+    <div class="chips">
+      <a class="md-chip" href="ARCHITECTURE_AND_DEBUG.md">ARCHITECTURE &amp; DEBUG</a>
+      <a class="md-chip" href="CAM_NANG.md">CẨM NANG</a>
+      <a class="md-chip" href="GOI3_THIET_KE_43_THANH.md">GÓI 3 · 43 THÀNH</a>
+      <a class="md-chip" href="LESSONS_LEARNED.md">LESSONS LEARNED</a>
+      <a class="md-chip" href="NHAN_XET_CHO_CLAUDE.md">NHẬN XÉT CHO CLAUDE</a>
+    </div>
+  </section>
+  <div class="empty" id="empty">Không tìm thấy tài liệu phù hợp.</div>
+</main>
+<script>
+const q = document.getElementById('q');
+q.addEventListener('input', () => {
+  const term = q.value.trim().toLowerCase();
+  let shown = 0;
+  document.querySelectorAll('.card').forEach(c => {
+    const ok = !term || c.dataset.search.includes(term);
+    c.style.display = ok ? '' : 'none';
+    if (ok) shown++;
+  });
+  document.querySelectorAll('section[data-sec]').forEach(s => {
+    const any = [...s.querySelectorAll('.card')].some(c => c.style.display !== 'none');
+    s.style.display = any ? '' : 'none';
+  });
+  document.getElementById('empty').style.display = shown === 0 ? 'block' : 'none';
+});
+</script>
+</body>
+</html>

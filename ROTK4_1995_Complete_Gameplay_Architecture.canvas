@@ -1,0 +1,864 @@
+{
+  "nodes": [
+    {
+      "id": "hub_root",
+      "type": "text",
+      "x": 1165,
+      "y": -230,
+      "width": 980,
+      "height": 150,
+      "color": "5",
+      "text": "# Tam Quốc Chí (1995 -> 2026 HD Remaster) — Toàn Bộ Gameplay\n**Ưu tiên chuẩn:** Windows (PC / WPK) > SNES / PS1 > Sách KOEI 1995 `SAN004s`\n**Quy ước màu:** Xanh lá = Khớp chuẩn 100% · Cam = Hạng mục nâng cấp kiến trúc riêng (Roadmap)\n**Tổng:** 7 nhóm · 39 hệ thống cốt lõi · Cập nhật 24/12/2026 (Gói 7)"
+    },
+    {
+      "id": "g1",
+      "type": "group",
+      "x": 0,
+      "y": 0,
+      "width": 430,
+      "height": 1025,
+      "label": "01. Bản Đồ, 43 Thành & 6 Hồi",
+      "color": "5"
+    },
+    {
+      "id": "c1_cities",
+      "type": "text",
+      "x": 20,
+      "y": 56,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "43 Thành Trì & Chỉ Số Gốc SAN004s\n• Dân số, Dân tâm, Vàng, Lương, Nông/Trị thủy/Thương/KT\n• Đồn trú, Sĩ khí, Huấn luyện, Ngựa/3 cấp nỏ\n• Nguồn: Cities1995.swift, Posts1995.swift"
+    },
+    {
+      "id": "c1_routes",
+      "type": "text",
+      "x": 20,
+      "y": 245,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "78 Đường Bộ Đối Xứng (156 tuyến)\n• Đủ 8 nút giao chuẩn SAN004s\n• Bến sông & 7 cửa ải phòng thủ\n• Nguồn: BattleGround.swift"
+    },
+    {
+      "id": "c1_scen",
+      "type": "text",
+      "x": 20,
+      "y": 434,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "6 Hồi Lịch Sử (189–235)\n• Thế lực: [18,16,8,10,3,3] · Trống: [17,18,9,8,3,3]\n• Ma trận thù địch mở màn (SAN004 pp.48–49)\n• S5 Ngô chưa xưng đế · S6 cả 3 đế vương"
+    },
+    {
+      "id": "c1_vacant",
+      "type": "text",
+      "x": 20,
+      "y": 623,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Thành Vô Chủ\n• 0 quân, di chuyển tướng sang tự chiếm\n• Có thể dùng để Dựng Cờ khi Lưu Vong"
+    },
+    {
+      "id": "c1_castles",
+      "type": "text",
+      "x": 20,
+      "y": 812,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "43 Thế Thành Công Thành (15 quy tắc)\n• Tường thẳng dài, đúng 1 cổng, khối cổng cân đối\n• 13 đình: 6 đình 1 tầng · 5 đình 2 tầng 3 gian · 2 kinh đô 5 gian\n• 0 kho lương, 0 phủ đường, đá góc 2 bên, bậc thang"
+    },
+    {
+      "id": "g2",
+      "type": "group",
+      "x": 480,
+      "y": 0,
+      "width": 430,
+      "height": 1214,
+      "label": "02. Vòng Lặp Tháng, Mùa & Kinh Tế",
+      "color": "5"
+    },
+    {
+      "id": "c2_jan",
+      "type": "text",
+      "x": 500,
+      "y": 56,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Tháng 1: Thu Thuế, Bổng Lộc & Trưởng Thành\n• Thu thuế vàng & trả lương quân (troops/100)\n• Bổng lộc theo phẩm hàm: 30 / 25 / 15 vàng\n• Tướng đến tuổi (sinh+15) tự xuất thế"
+    },
+    {
+      "id": "c2_council",
+      "type": "text",
+      "x": 500,
+      "y": 245,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Nghị Sự Đầu Năm (議政)\n• Họp mỗi tháng 1 khi có tướng hợp lệ\n• Quân sư & chư tướng hiến sách (Gói 7: 100% Th1)"
+    },
+    {
+      "id": "c2_summer",
+      "type": "text",
+      "x": 500,
+      "y": 434,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Tháng 4–6: Lũ Lụt & Bão Mùa Hạ\n• floodControl >= 60 giảm thiệt hại\n• Sửa sàn max(60) không bao giờ tăng chỉ số thấp (Gói 7)"
+    },
+    {
+      "id": "c2_jul",
+      "type": "text",
+      "x": 500,
+      "y": 623,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Tháng 7: Thu Hoạch & Lương Năm\n• Đúng 1 hệ số mùa: Được mùa ×1.5 / Mất mùa ×0.5\n• Phát lương cả năm (troops/2)\n• Hết lương: đào ngũ, sĩ khí -12, trung thành -8"
+    },
+    {
+      "id": "c2_revolt",
+      "type": "text",
+      "x": 500,
+      "y": 812,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Nổi Loạn Dân Chúng (PC < 50)\n• Kiểm vào Tháng 1, 4, 7, 10\n• Giảm quân, dân số, nông nghiệp, dân tâm\n• Chặn nâng dân tâm/chỉ số khi thiên tai (Gói 7)"
+    },
+    {
+      "id": "c2_merchant",
+      "type": "text",
+      "x": 500,
+      "y": 1001,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Thương Nhân (商人)\n• Giá lúa chuẩn PC/SFC: Mua 1..9 · Bán 9..17 bao/vàng\n• 6 trung tâm thường trực bán nỏ/cường nỏ/ngựa\n• Không tồn kho giới hạn ngoài hub (Roadmap)"
+    },
+    {
+      "id": "g3",
+      "type": "group",
+      "x": 960,
+      "y": 0,
+      "width": 430,
+      "height": 1025,
+      "label": "03. Nội Chính & Vận Tải",
+      "color": "5"
+    },
+    {
+      "id": "c3_dom",
+      "type": "text",
+      "x": 980,
+      "y": 56,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Phát Triển Nội Chính\n• Khuyến nông, Thương mại, Trị thủy, Kỹ thuật\n• Mỗi việc tăng +1 Dân tâm (tối đa 100)\n• Có thể giao Trực Ban dài hạn"
+    },
+    {
+      "id": "c3_relief",
+      "type": "text",
+      "x": 980,
+      "y": 245,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Chẩn Tế Dân Lành (施し)\n• Chi phí: 0 vàng · 1.000 lương\n• Trần dân tâm: 80 (81–100 phải làm nội chính)"
+    },
+    {
+      "id": "c3_equip",
+      "type": "text",
+      "x": 980,
+      "y": 434,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Chế Tạo Khí Giới & Luyện Quân\n• Nỏ thường / Cường nỏ / Liên châu nỏ / Xung xa / Phát thạch\n• Tướng có Chế tạo giảm nửa tiền vàng\n• Tuyển quân: ≥50.000 dân, 10v+10l/100 quân, giảm HL & SK -6"
+    },
+    {
+      "id": "c3_transport",
+      "type": "text",
+      "x": 980,
+      "y": 623,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Vận Tải Tài Nguyên (輸送)\n• Chuyển vàng, lương, quân giữa các thành\n• Gói 7: Rủi ro cướp đường 12% khi dân tâm <60, thiếu hộ tống & không kề nhau"
+    },
+    {
+      "id": "c3_multimo",
+      "type": "text",
+      "x": 980,
+      "y": 812,
+      "width": 390,
+      "height": 165,
+      "color": "2",
+      "text": "Lệnh Nhiều Tháng & Trần 200 (Roadmap)\n• Hiện 1 tướng/lệnh/tháng (Trực ban lo phần lặp)\n• Nhiều tướng gộp huấn luyện/chế tạo để sau"
+    },
+    {
+      "id": "g4",
+      "type": "group",
+      "x": 1440,
+      "y": 0,
+      "width": 430,
+      "height": 1214,
+      "label": "04. Nhân Sự, Phẩm Hàm, Bảo Vật & 8 Kỳ Nhân",
+      "color": "5"
+    },
+    {
+      "id": "c4_roster",
+      "type": "text",
+      "x": 1460,
+      "y": 56,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "455 Võ Tướng & 5 Trục Tính Cách\n• 76 chính + 379 mở rộng (181 chân dung PNG)\n• Vòng tương hợp 150 điểm & huyết thống\n• Liệt truyện đủ 455 tướng + lọc Core/Ext"
+    },
+    {
+      "id": "c4_ranks",
+      "type": "text",
+      "x": 1460,
+      "y": 245,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "6 Phẩm Hàm & 15 Tước Tướng Quân\n• Chúa công, Thái thú, Quân sư (INT>90, POL>80)\n• Thị trung (POL>85), Tướng quân (LDR+WAR≥150), Tướng thường\n• Bỏ nút Quân sư trùng; lọc Quân sư ban đầu hợp lệ"
+    },
+    {
+      "id": "c4_person",
+      "type": "text",
+      "x": 1460,
+      "y": 434,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Chiêu Mộ, Ban Thưởng & Xử Phạt\n• Chiêu mộ: tương hợp sứ giả-mục tiêu + thái độ (Gói 7)\n• Ban thưởng: không giới hạn/tháng (PC), chọn mức vàng (Gói 7)\n• Xử phạt: Giáng chức / Bãi chức / Thu bảo vật (Ranks1995)"
+    },
+    {
+      "id": "c4_items",
+      "type": "text",
+      "x": 1460,
+      "y": 623,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "24 Bảo Vật + Ngọc Tỷ Giả (偽玉璽)\n• Sách y dược trị thương ngay ở thành chúa công\n• Ngọc tỷ thật/giả & sách y dược định giá 9.000 vàng\n• Danh mã thoát thân 100% khi bị bắt"
+    },
+    {
+      "id": "c4_sages",
+      "type": "text",
+      "x": 1460,
+      "y": 812,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "8 Dị Nhân (Kỳ Nhân)\n• Tư Mã Huy, Hứa Thiệu (10% dạy kỹ năng, chỉ số cố định)\n• Hoa Đà, Vu Cát (chỉ trao sách khi Chúa công thăm)\n• Tả Từ (Lạc Lôi hiếm 20%), Quản Lộ, Phổ Tịnh, Mã Quân"
+    },
+    {
+      "id": "c4_life",
+      "type": "text",
+      "x": 1460,
+      "y": 1001,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Trưởng Thành, Chấn Thương, Tuổi Thọ & Kế Vị\n• Thương tật giảm WAR/LDR, không giảm POL\n• Chết già (chúa công ≥50 tuổi) -> chọn người kế vị"
+    },
+    {
+      "id": "g5",
+      "type": "group",
+      "x": 1920,
+      "y": 0,
+      "width": 430,
+      "height": 1214,
+      "label": "05. Ngoại Giao, Mưu Kế, Ngoại Tộc & Sự Kiện",
+      "color": "5"
+    },
+    {
+      "id": "c5_diplo",
+      "type": "text",
+      "x": 1940,
+      "y": 56,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Ngoại Giao (外交) & Bảng Thù Địch G1\n• Kết minh 1–5 năm (chọn trên UI Gói 7, 100v/năm)\n• Liên quân 3 tháng, Đổi/Chuộc tù binh, Khuyên hàng\n• Thù địch chuẩn G1: ký -20, từ chối +5, phá minh +20/+10"
+    },
+    {
+      "id": "c5_plots",
+      "type": "text",
+      "x": 1940,
+      "y": 245,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "7 Mưu Kế Thành Trì (0 Vàng)\n• Do thám (Gói 7: 0 vàng), Điệp báo (trần Trị thủy 50)\n• Mua chuộc (xét trung thành & nội ứng), Xúi phản (cấm huyết thống)\n• Lưu ngôn (chọn Tướng/Dân), Phóng hỏa (chọn Lương/Vũ khí/Cả hai)"
+    },
+    {
+      "id": "c5_hide",
+      "type": "text",
+      "x": 1940,
+      "y": 434,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Mai Phục (埋伏)\n• Trung thành ≥95, 0 vàng, tối đa 1 người/thành\n• Gói 7: Gửi tin tình báo định kỳ mỗi 2 tháng\n• Vào trận gọi Nội Ứng lật cờ"
+    },
+    {
+      "id": "c5_tribes",
+      "type": "text",
+      "x": 1940,
+      "y": 623,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "4 Ngoại Tộc (24 Tướng Ngoại Tộc)\n• Ô Hoàn (≤207), Nam Man (≥208), Khương & Sơn Việt (189+)\n• Mời đánh địch tăng thù địch +5 với chủ thành bị đánh (Gói 7)"
+    },
+    {
+      "id": "c5_exile",
+      "type": "text",
+      "x": 1940,
+      "y": 812,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Lưu Vong (放浪 — 5 Lệnh)\n• Di chuyển · Chiêu mộ · Xin viện trợ (-5/+5 thù địch)\n• Nghe tin đồn · Dựng cờ tại thành trống\n• Nối chuẩn sang Ranks1995.goIntoExile()"
+    },
+    {
+      "id": "c5_events",
+      "type": "text",
+      "x": 1940,
+      "y": 1001,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "4 Sự Kiện Lịch Sử Ẩn\n• Liên minh chống Đổng Trác (Th2/190, 11 chư hầu chuẩn)\n• Liên hoàn kế Điêu Thuyền (3 bước tại Trường An)\n• Tam cố thảo lư (Gói 7: có lựa chọn để Từ Thứ đi/ở)\n• Xưng Đế (≥22 thành, Lạc Dương, Ngọc tỷ thật, <234)"
+    },
+    {
+      "id": "g6",
+      "type": "group",
+      "x": 2400,
+      "y": 0,
+      "width": 430,
+      "height": 1403,
+      "label": "06. Dã Chiến, Công Thành, Thủy Chiến & Ải Chiến",
+      "color": "5"
+    },
+    {
+      "id": "c6_maps",
+      "type": "text",
+      "x": 2420,
+      "y": 56,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "45 Chiến Trường, 7 Ải, 3 Thủy Chiến\n• 16 vùng G1..G16 + 29 cổ chiến trường H1..H29\n• Gói 7: Thêm đầm lầy (.marsh, MP 5) vào H5 Hoài Âm & H7 Hợp Phì\n• Lưới 4 hướng hiện tại vs 6 hướng lục giác (Roadmap)"
+    },
+    {
+      "id": "c6_weather",
+      "type": "text",
+      "x": 2420,
+      "y": 245,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Thời Tiết 5 Bậc & Gió Lặng (.calm)\n• Quang / Mây / Mưa phùn / Mưa rào / Bão mưa lớn\n• Lạc Lôi chỉ đánh trong Bão (diệt 90%)\n• Cung thủ: Mưa 1.20× · Bão 1.80×\n• Gói 7: Gió Lặng không lan lửa, tắt nhanh gấp đôi"
+    },
+    {
+      "id": "c6_fire",
+      "type": "text",
+      "x": 2420,
+      "y": 434,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Hỏa Công & Địa Hình\n• Lửa thiêu quân lẫn lương thảo (SAN004s p.116)\n• Cấm đi vào ô đang cháy; Cầu chống lửa (PC)\n• Bộ binh lội sông MP 7 (cận chiến 0.25×, trúng tên 1.60×)\n• Rừng đánh ra 0.67× (trừ phục kích)"
+    },
+    {
+      "id": "c6_combat",
+      "type": "text",
+      "x": 2420,
+      "y": 623,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Vũ Khí, Thể Lực & Tương Tác\n• 3 cấp nỏ (1.0× / 1.5× / 2.0×), tỷ lệ cự ly 2.0:1.3:1.0\n• Phát thạch xa phá cổng 3.2×; cổng theo bảng 43 thành\n• Xung kích bất lợi bên công (1.25–1.30× vs phản 2.00×)\n• Thể lực kỹ năng ≥60 (Windows/WPK) · Hư báo dùng cả dã chiến"
+    },
+    {
+      "id": "c6_supply",
+      "type": "text",
+      "x": 2420,
+      "y": 812,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Lương Thảo, Đội Giữ Lương & 30 Ngày\n• Xóa sạch Kho Lương (.granary, granary_1995.png)\n• Đội giữ lương (兵糧部隊): mất chủ tướng dã chiến mất lương & -15 SK\n• Tiêu hao chuẩn: 1.000 lương / 10.000 quân / 30 ngày\n• Quá 30 ngày -> Trường kỳ chiến sang tháng sau"
+    },
+    {
+      "id": "c6_siege",
+      "type": "text",
+      "x": 2420,
+      "y": 1001,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Công Thành, Thang, Sửa Cổng & Dò Tin\n• Leo thang mất 1 đêm, dễ tổn thương 1.30× / 2.20×\n• Xuất kích dự bị giới hạn <5 đội & <10 tướng\n• Xem thông tin địch tốn 100 vàng (Gói 7)\n• Nút Đình Chiến/Khuyên Hàng/Mở Thành đầu hàng thống nhất"
+    },
+    {
+      "id": "c6_hex",
+      "type": "text",
+      "x": 2420,
+      "y": 1190,
+      "width": 390,
+      "height": 165,
+      "color": "2",
+      "text": "Lưới 6 Hướng Lục Giác (Roadmap)\n• Hiện dùng lưới thoi 4 hướng đồng bộ 2.5D/3D\n• Nâng lên 6 hướng là đợt tái cấu trúc riêng"
+    },
+    {
+      "id": "g7",
+      "type": "group",
+      "x": 2880,
+      "y": 0,
+      "width": 430,
+      "height": 1025,
+      "label": "07. Đấu Tướng, Tù Binh, Âm Nhạc & Lưu Ván",
+      "color": "5"
+    },
+    {
+      "id": "c7_duel",
+      "type": "text",
+      "x": 2900,
+      "y": 56,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Đấu Tướng (一騎討ち) & Chí Mạng\n• Hệ số ẩn: Lữ Bố +16, Triệu Vân +7, Tào Báo, Hoàng Trung\n• Gói 7: Nối wasLethalBlow vào BattleOutcome.killedOfficerIds\n• Chênh WAR ≥25 (không có danh mã) chém chết tướng thật!"
+    },
+    {
+      "id": "c7_captive",
+      "type": "text",
+      "x": 2900,
+      "y": 245,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Tù Binh & Giải Phóng Khi Chiếm Thành\n• Thu phục (thù địch +2) / Giam (+4) / Thả (-8) / Trảm (+6)\n• Chiếm thành tự giải phóng tù binh cũ bị giam bên trong"
+    },
+    {
+      "id": "c7_audio",
+      "type": "text",
+      "x": 2900,
+      "y": 434,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Âm Nhạc 25 BGM + 25 SFX\n• Đầy đủ 25 bài nhạc bối cảnh & 25 SFX WAV\n• Tắt nhạc khi app không ở foreground\n• Gói 7: Nút tắt SFX độc lập (isSFXMuted)"
+    },
+    {
+      "id": "c7_save",
+      "type": "text",
+      "x": 2900,
+      "y": 623,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Hệ Thống Lưu Ván (10 Ô Thủ Công PC)\n• Tự động lưu slot_0 + xoay vòng truoc_*.json\n• 10 ô thủ công chuẩn Windows/PC\n• Sửa lời nhắc thoát #1..#10 (Gói 7)"
+    },
+    {
+      "id": "c7_ending",
+      "type": "text",
+      "x": 2900,
+      "y": 812,
+      "width": 390,
+      "height": 165,
+      "color": "4",
+      "text": "Chấm Điểm Thống Nhất (SNES 4 Bậc)\n• Binh lực ≥430.000 quân (+5)\n• Chất lượng thành trung bình chia /10 chuẩn\n• 4 bậc: Kém / Yếu / Trung bình / Xuất sắc"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_hub_g1",
+      "fromNode": "hub_root",
+      "fromSide": "bottom",
+      "toNode": "g1",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c1_cities_c1_routes",
+      "fromNode": "c1_cities",
+      "fromSide": "bottom",
+      "toNode": "c1_routes",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c1_routes_c1_scen",
+      "fromNode": "c1_routes",
+      "fromSide": "bottom",
+      "toNode": "c1_scen",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c1_scen_c1_vacant",
+      "fromNode": "c1_scen",
+      "fromSide": "bottom",
+      "toNode": "c1_vacant",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c1_vacant_c1_castles",
+      "fromNode": "c1_vacant",
+      "fromSide": "bottom",
+      "toNode": "c1_castles",
+      "toSide": "top"
+    },
+    {
+      "id": "e_hub_g2",
+      "fromNode": "hub_root",
+      "fromSide": "bottom",
+      "toNode": "g2",
+      "toSide": "top"
+    },
+    {
+      "id": "e_g1_g2",
+      "fromNode": "g1",
+      "fromSide": "right",
+      "toNode": "g2",
+      "toSide": "left"
+    },
+    {
+      "id": "e_c2_jan_c2_council",
+      "fromNode": "c2_jan",
+      "fromSide": "bottom",
+      "toNode": "c2_council",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c2_council_c2_summer",
+      "fromNode": "c2_council",
+      "fromSide": "bottom",
+      "toNode": "c2_summer",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c2_summer_c2_jul",
+      "fromNode": "c2_summer",
+      "fromSide": "bottom",
+      "toNode": "c2_jul",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c2_jul_c2_revolt",
+      "fromNode": "c2_jul",
+      "fromSide": "bottom",
+      "toNode": "c2_revolt",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c2_revolt_c2_merchant",
+      "fromNode": "c2_revolt",
+      "fromSide": "bottom",
+      "toNode": "c2_merchant",
+      "toSide": "top"
+    },
+    {
+      "id": "e_hub_g3",
+      "fromNode": "hub_root",
+      "fromSide": "bottom",
+      "toNode": "g3",
+      "toSide": "top"
+    },
+    {
+      "id": "e_g2_g3",
+      "fromNode": "g2",
+      "fromSide": "right",
+      "toNode": "g3",
+      "toSide": "left"
+    },
+    {
+      "id": "e_c3_dom_c3_relief",
+      "fromNode": "c3_dom",
+      "fromSide": "bottom",
+      "toNode": "c3_relief",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c3_relief_c3_equip",
+      "fromNode": "c3_relief",
+      "fromSide": "bottom",
+      "toNode": "c3_equip",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c3_equip_c3_transport",
+      "fromNode": "c3_equip",
+      "fromSide": "bottom",
+      "toNode": "c3_transport",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c3_transport_c3_multimo",
+      "fromNode": "c3_transport",
+      "fromSide": "bottom",
+      "toNode": "c3_multimo",
+      "toSide": "top"
+    },
+    {
+      "id": "e_hub_g4",
+      "fromNode": "hub_root",
+      "fromSide": "bottom",
+      "toNode": "g4",
+      "toSide": "top"
+    },
+    {
+      "id": "e_g3_g4",
+      "fromNode": "g3",
+      "fromSide": "right",
+      "toNode": "g4",
+      "toSide": "left"
+    },
+    {
+      "id": "e_c4_roster_c4_ranks",
+      "fromNode": "c4_roster",
+      "fromSide": "bottom",
+      "toNode": "c4_ranks",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c4_ranks_c4_person",
+      "fromNode": "c4_ranks",
+      "fromSide": "bottom",
+      "toNode": "c4_person",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c4_person_c4_items",
+      "fromNode": "c4_person",
+      "fromSide": "bottom",
+      "toNode": "c4_items",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c4_items_c4_sages",
+      "fromNode": "c4_items",
+      "fromSide": "bottom",
+      "toNode": "c4_sages",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c4_sages_c4_life",
+      "fromNode": "c4_sages",
+      "fromSide": "bottom",
+      "toNode": "c4_life",
+      "toSide": "top"
+    },
+    {
+      "id": "e_hub_g5",
+      "fromNode": "hub_root",
+      "fromSide": "bottom",
+      "toNode": "g5",
+      "toSide": "top"
+    },
+    {
+      "id": "e_g4_g5",
+      "fromNode": "g4",
+      "fromSide": "right",
+      "toNode": "g5",
+      "toSide": "left"
+    },
+    {
+      "id": "e_c5_diplo_c5_plots",
+      "fromNode": "c5_diplo",
+      "fromSide": "bottom",
+      "toNode": "c5_plots",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c5_plots_c5_hide",
+      "fromNode": "c5_plots",
+      "fromSide": "bottom",
+      "toNode": "c5_hide",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c5_hide_c5_tribes",
+      "fromNode": "c5_hide",
+      "fromSide": "bottom",
+      "toNode": "c5_tribes",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c5_tribes_c5_exile",
+      "fromNode": "c5_tribes",
+      "fromSide": "bottom",
+      "toNode": "c5_exile",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c5_exile_c5_events",
+      "fromNode": "c5_exile",
+      "fromSide": "bottom",
+      "toNode": "c5_events",
+      "toSide": "top"
+    },
+    {
+      "id": "e_hub_g6",
+      "fromNode": "hub_root",
+      "fromSide": "bottom",
+      "toNode": "g6",
+      "toSide": "top"
+    },
+    {
+      "id": "e_g5_g6",
+      "fromNode": "g5",
+      "fromSide": "right",
+      "toNode": "g6",
+      "toSide": "left"
+    },
+    {
+      "id": "e_c6_maps_c6_weather",
+      "fromNode": "c6_maps",
+      "fromSide": "bottom",
+      "toNode": "c6_weather",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c6_weather_c6_fire",
+      "fromNode": "c6_weather",
+      "fromSide": "bottom",
+      "toNode": "c6_fire",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c6_fire_c6_combat",
+      "fromNode": "c6_fire",
+      "fromSide": "bottom",
+      "toNode": "c6_combat",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c6_combat_c6_supply",
+      "fromNode": "c6_combat",
+      "fromSide": "bottom",
+      "toNode": "c6_supply",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c6_supply_c6_siege",
+      "fromNode": "c6_supply",
+      "fromSide": "bottom",
+      "toNode": "c6_siege",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c6_siege_c6_hex",
+      "fromNode": "c6_siege",
+      "fromSide": "bottom",
+      "toNode": "c6_hex",
+      "toSide": "top"
+    },
+    {
+      "id": "e_hub_g7",
+      "fromNode": "hub_root",
+      "fromSide": "bottom",
+      "toNode": "g7",
+      "toSide": "top"
+    },
+    {
+      "id": "e_g6_g7",
+      "fromNode": "g6",
+      "fromSide": "right",
+      "toNode": "g7",
+      "toSide": "left"
+    },
+    {
+      "id": "e_c7_duel_c7_captive",
+      "fromNode": "c7_duel",
+      "fromSide": "bottom",
+      "toNode": "c7_captive",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c7_captive_c7_audio",
+      "fromNode": "c7_captive",
+      "fromSide": "bottom",
+      "toNode": "c7_audio",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c7_audio_c7_save",
+      "fromNode": "c7_audio",
+      "fromSide": "bottom",
+      "toNode": "c7_save",
+      "toSide": "top"
+    },
+    {
+      "id": "e_c7_save_c7_ending",
+      "fromNode": "c7_save",
+      "fromSide": "bottom",
+      "toNode": "c7_ending",
+      "toSide": "top"
+    },
+    {
+      "id": "ex_c1_scen_c2_jan",
+      "fromNode": "c1_scen",
+      "fromSide": "right",
+      "toNode": "c2_jan",
+      "toSide": "left",
+      "label": "Mở màn"
+    },
+    {
+      "id": "ex_c2_jul_c3_dom",
+      "fromNode": "c2_jul",
+      "fromSide": "right",
+      "toNode": "c3_dom",
+      "toSide": "left",
+      "label": "Vàng & lương"
+    },
+    {
+      "id": "ex_c3_equip_c6_combat",
+      "fromNode": "c3_equip",
+      "fromSide": "right",
+      "toNode": "c6_combat",
+      "toSide": "left",
+      "label": "Vũ khí"
+    },
+    {
+      "id": "ex_c4_sages_c4_items",
+      "fromNode": "c4_sages",
+      "fromSide": "right",
+      "toNode": "c4_items",
+      "toSide": "left",
+      "label": "Tặng sách"
+    },
+    {
+      "id": "ex_c5_hide_c6_siege",
+      "fromNode": "c5_hide",
+      "fromSide": "right",
+      "toNode": "c6_siege",
+      "toSide": "left",
+      "label": "Nội ứng"
+    },
+    {
+      "id": "ex_c6_combat_c7_duel",
+      "fromNode": "c6_combat",
+      "fromSide": "right",
+      "toNode": "c7_duel",
+      "toSide": "left",
+      "label": "Đấu tướng"
+    },
+    {
+      "id": "ex_c6_siege_c7_captive",
+      "fromNode": "c6_siege",
+      "fromSide": "right",
+      "toNode": "c7_captive",
+      "toSide": "left",
+      "label": "Bắt tướng"
+    }
+  ]
+}
