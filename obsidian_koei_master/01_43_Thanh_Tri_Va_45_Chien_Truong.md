@@ -539,3 +539,53 @@ Sách KOEI `SAN004s` (ảnh 84–112) và sổ tay Steam `[Windows/PC/WPK]` xác
 | H8 | **Nhu Tu Khẩu** (濡須口) | Thọ Xuân, Lư Giang → Kiến Nghiệp | Mọi đội tự động lên thuyền (tầm đi 12, chi phí sông 3, hiệu quả 6); cấm Xung kích, Đấu tướng, Nội ứng |
 | H10 | **Xích Bích** (赤壁) | Giang Lăng, Giang Hạ, Trường Sa → Sài Tang | Tướng có kỹ năng **Thủy chiến (`海戦`)** tăng sức đánh lên **300%**; Liên hoàn (`連環`) thay Hỗn loạn |
 | H23 | **Di Lăng** (夷陵) | Vĩnh An, Vũ Lăng → Giang Lăng | Hỏa kế chỉ đốt được thuyền địch; lệnh **Dập lửa (`消火`)** dập cháy trên thuyền |
+
+---
+
+## 6. Đối Chiếu 43 Thành Cổ ↔ Thành Phố Trung Quốc Hiện Đại
+
+| # | Thành cổ (Tam Quốc) | Chữ Hán | Nay là (Trung Quốc hiện đại) |
+|---|---|---|---|
+| 01 | **Tây Lương** (Xi Liang) | 西涼 | Vũ Uy (Wuwei, 武威), Cam Túc |
+| 02 | **An Định** (An Ding) | 安定 | Bình Lương (Pingliang, 平凉), Cam Túc |
+| 03 | **Thiên Thủy** (Tian Shui) | 天水 | Thiên Thủy (Tianshui, 天水), Cam Túc |
+| 04 | **Hạ Biện** (Xia Bian) | 下弁 | Thành Huyện, Lũng Nam (Longnan, 陇南), Cam Túc |
+| 05 | **Tương Bình** (Xiang Ping) | 襄平 | Liêu Dương (Liaoyang, 辽阳), Liêu Ninh |
+| 06 | **Bắc Bình** (Bei Ping) | 北平 | Đường Sơn / Lư Long (Tangshan, 唐山), Hà Bắc |
+| 07 | **Đại Huyện** (Dai Xian) | 代県 | Đại Huyện, Hãn Châu (Xinzhou, 忻州), Sơn Tây |
+| 08 | **Tấn Dương** (Jin Yang) | 晋陽 | Thái Nguyên (Taiyuan, 太原), Sơn Tây |
+| 09 | **Nam Bì** (Nan Pi) | 南皮 | Nam Bì, Thương Châu (Cangzhou, 沧州), Hà Bắc |
+| 10 | **Nghiệp Thành** (Ye) | 鄴 | Lâm Chương, Hàm Đan (Handan, 邯郸), Hà Bắc |
+| 11 | **Bình Nguyên** (Ping Yuan) | 平原 | Bình Nguyên, Đức Châu (Dezhou, 德州), Sơn Đông |
+| 12 | **Bắc Hải** (Bei Hai) | 北海 | Duy Phường (Weifang, 潍坊), Sơn Đông |
+| 13 | **Hoằng Nông** (Hong Nong) | 弘農 | Linh Bảo, Tam Môn Hiệp (Sanmenxia, 三门峡), Hà Nam |
+| 14 | **Trường An** (Chang An) | 長安 | Tây An (Xi'an, 西安), Thiểm Tây |
+| 15 | **Lạc Dương** (Luo Yang) | 洛陽 | Lạc Dương (Luoyang, 洛阳), Hà Nam |
+| 16 | **Bộc Dương** (Pu Yang) | 濮陽 | Bộc Dương (Puyang, 濮阳), Hà Nam |
+| 17 | **Trần Lưu** (Chen Liu) | 陳留 | Khai Phong (Kaifeng, 开封), Hà Nam |
+| 18 | **Từ Châu** (Xu Zhou) | 徐州 | Từ Châu (Xuzhou, 徐州), Giang Tô |
+| 19 | **Hứa Xương** (Xu Chang) | 許昌 | Hứa Xương (Xuchang, 许昌), Hà Nam |
+| 20 | **Tiêu Huyện** (Qiao) | 譙 | Bạc Châu (Bozhou, 亳州), An Huy |
+| 21 | **Hạ Bì** (Xia Pi) | 下邳 | Bi Châu, Từ Châu (Pizhou / Xuzhou, 邳州), Giang Tô |
+| 22 | **Nhữ Nam** (Ru Nan) | 汝南 | Nhữ Nam, Trú Mã Điếm (Zhumadian, 驻马店), Hà Nam |
+| 23 | **Thọ Xuân** (Shou Chun) | 寿春 | Thọ Huyện, Hoài Nam (Huainan, 淮南), An Huy |
+| 24 | **Lư Giang** (Lu Jiang) | 廬江 | Lư Giang, Hợp Phì (Hefei, 合肥), An Huy |
+| 25 | **Kiến Nghiệp** (Jian Ye) | 建業 | Nam Kinh (Nanjing, 南京), Giang Tô |
+| 26 | **Ngô Quận** (Wu) | 呉 | Tô Châu (Suzhou, 苏州), Giang Tô |
+| 27 | **Cối Kê** (Hui Ji) | 会稽 | Thiệu Hưng (Shaoxing, 绍兴), Chiết Giang |
+| 28 | **Sài Tang** (Chai Sang) | 柴桑 | Cửu Giang (Jiujiang, 九江), Giang Tây |
+| 29 | **Uyển Thành** (Wan) | 宛 | Nam Dương (Nanyang, 南阳), Hà Nam |
+| 30 | **Tân Dã** (Xin Ye) | 新野 | Tân Dã, Nam Dương (Nanyang, 南阳), Hà Nam |
+| 31 | **Tương Dương** (Xiang Yang) | 襄陽 | Tương Dương (Xiangyang, 襄阳), Hồ Bắc |
+| 32 | **Giang Hạ** (Jiang Xia) | 江夏 | Vũ Hán — Vũ Xương / Giang Hạ (Wuhan, 武汉), Hồ Bắc |
+| 33 | **Giang Lăng** (Jiang Ling) | 江陵 | Kinh Châu (Jingzhou, 荆州), Hồ Bắc |
+| 34 | **Trường Sa** (Chang Sha) | 長沙 | Trường Sa (Changsha, 长沙), Hồ Nam |
+| 35 | **Vũ Lăng** (Wu Ling) | 武陵 | Thường Đức (Changde, 常德), Hồ Nam |
+| 36 | **Linh Lăng** (Ling Ling) | 零陵 | Vĩnh Châu (Yongzhou, 永州), Hồ Nam |
+| 37 | **Quế Dương** (Gui Yang) | 桂陽 | Sâm Châu (Chenzhou, 郴州), Hồ Nam |
+| 38 | **Hán Trung** (Han Zhong) | 漢中 | Hán Trung (Hanzhong, 汉中), Thiểm Tây |
+| 39 | **Thượng Dung** (Shang Yong) | 上庸 | Trúc Sơn, Thập Yển (Shiyan, 十堰), Hồ Bắc |
+| 40 | **Vĩnh An** (Yong An) | 永安 | Phụng Tiết — thành Bạch Đế, Trùng Khánh (Chongqing, 重庆) |
+| 41 | **Tử Đồng** (Zi Tong) | 梓潼 | Tử Đồng, Miên Dương (Mianyang, 绵阳), Tứ Xuyên |
+| 42 | **Giang Châu** (Jiang Zhou) | 江州 | Trùng Khánh (Chongqing, 重庆) |
+| 43 | **Thành Đô** (Cheng Du) | 成都 | Thành Đô (Chengdu, 成都), Tứ Xuyên |
