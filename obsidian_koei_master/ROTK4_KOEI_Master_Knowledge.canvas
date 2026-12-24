@@ -1,0 +1,478 @@
+{
+  "nodes": [
+    {
+      "id": "grp_hub",
+      "type": "group",
+      "x": 460,
+      "y": -480,
+      "width": 2360,
+      "height": 420,
+      "color": "6",
+      "label": "KOEI ROTK IV (三國志IV · 1994–1995) — MASTER ENCYCLOPEDIA VAULT"
+    },
+    {
+      "id": "file_00",
+      "type": "file",
+      "file": "00_KOEI_ROTK4_Master_Bible.md",
+      "x": 500,
+      "y": -410,
+      "width": 720,
+      "height": 310,
+      "color": "5"
+    },
+    {
+      "id": "file_01",
+      "type": "file",
+      "file": "01_43_Thanh_Tri_Va_45_Chien_Truong.md",
+      "x": 1280,
+      "y": -410,
+      "width": 720,
+      "height": 310,
+      "color": "4"
+    },
+    {
+      "id": "file_02",
+      "type": "file",
+      "file": "02_Toan_Bo_455_Nhan_Vat_Bao_Vat_Ngoai_Toc.md",
+      "x": 2060,
+      "y": -410,
+      "width": 720,
+      "height": 310,
+      "color": "3"
+    },
+    {
+      "id": "grp_d1",
+      "type": "group",
+      "x": 0,
+      "y": 40,
+      "width": 760,
+      "height": 740,
+      "color": "1",
+      "label": "1 · CORE LOOP, CALENDAR & PLATFORM MATRIX"
+    },
+    {
+      "id": "d1_top",
+      "type": "text",
+      "text": "### Core Turn Loop & Calendar `[US-Manual]` `[SAN004s]`\n- **1 Turn = 1 Month** (12/yr); end turn via `Rest (休養)` `[Windows/PC/WPK]` or `B → YES` `[SNES/SFC]`.\n- **Seasons:** Spring (1–3), Summer (4–6, floods/typhoons), Fall (7–9, harvest), Winter (10–12, snow from Oct).\n- **Jan:** Gold tax + officer/soldier gold pay + **Annual Council (`評定` ~30% chance)** `[SAN004s p.187]`.\n- **Jul:** Rice tax + provisions pay; unpaid troops desert & officers lose loyalty `[US-Manual]`.\n- **Parallel work:** 1 command/officer/mo; pairing with Domestic cuts Domestic output **<50%** `[US-Manual]`.",
+      "x": 30,
+      "y": 100,
+      "width": 700,
+      "height": 290,
+      "color": "1"
+    },
+    {
+      "id": "d1_bl",
+      "type": "text",
+      "text": "### Windows / PC / WPK `[Windows/PC/WPK]`\n- Pure **mouse UI**, 10 save slots, flat map + minimap + `ARMY/PEOPLE/OFFICER` color overlays.\n- Skill grid: **4 cols × 6 rows** (`Confuse`, `Snoop`, `Bolt`).\n- Duel: **1 shared bar** (blue/red).\n- Plot stamina threshold: **60** (PUK/Win) vs 80 (orig).\n- **PUK** adds 3 scenarios (6/189, 5/190, 1/225 Tribes), editors, Duel/Sound Mode.",
+      "x": 30,
+      "y": 420,
+      "width": 335,
+      "height": 330
+    },
+    {
+      "id": "d1_br",
+      "type": "text",
+      "text": "### SNES/SFC vs PS1/Saturn `[SNES/SFC]` `[PS1/Saturn]`\n- **SNES/SFC:** Mode 7 tilted map, **1 save slot** (24Mbit ROM), 6 scenarios only, **0 voice/shouts**.\n- Grid: **SFC-JP 6×4** (10 cmds, 3 city pages) vs **SNES-US 3×8** (5 cmds, 4 pages).\n- **PS1/Saturn:** Live-action FMVs; **PS1** has 6×4 grid (`Study`/`Thunder`/`Mind`), **duel shout** (`でやぁぁぁぁっ！`), no PS Mouse.",
+      "x": 395,
+      "y": 420,
+      "width": 335,
+      "height": 330
+    },
+    {
+      "id": "grp_d2",
+      "type": "group",
+      "x": 840,
+      "y": 40,
+      "width": 760,
+      "height": 740,
+      "color": "2",
+      "label": "2 · DOMESTIC, ECONOMY, MARKET & DISASTERS"
+    },
+    {
+      "id": "d2_top",
+      "type": "text",
+      "text": "### Domestic Caps & Tested Efficiency `[SAN004s]` `[US-Manual]`\n- **Caps:** Pop `3,000,000` · Farm `200` · Economy `200` · Tech `200` · Dam `100` · Support `100` · Gold/Rice `50,000` · Soldiers/Horses `9,999×100`.\n- **POL Scaling (`SAN004s p.69`):** POL `93+79` → 27g/pt (7 mos); POL `44+40` → 90g/pt (12 mos) — **high POL is ~3× cheaper & faster**.\n- **Give (`施し`):** max 1,000 rice/turn, **hard cap Support = 80** (80→100 via Domestic only) `[SAN004s p.171]`.\n- **Snoop (`諜報`):** free copy up to **100** (Farm/Econ/Tech) and **50** (Dam) `[SAN004s p.174]`.",
+      "x": 870,
+      "y": 100,
+      "width": 700,
+      "height": 290,
+      "color": "2"
+    },
+    {
+      "id": "d2_bl",
+      "type": "text",
+      "text": "### Market (`商人`) & Trade Hubs `[SAN004s]` `[SAN004]`\n- Rice rate = rice per 1 gold: **Sell 9–17**, **Buy 1–9** → **9 is best for BOTH** `[SAN004s p.59]`.\n- Crossbow `20–30g`, Strong `30–40g`, Horse `10–30g`; Auto-XBow/Ram/Catapult **build-only**.\n- Regular hubs: **Nanpi, Xiangyang, Jianye, Chengdu**; unlimited buy in **Luoyang/Chang'an**; unlimited horses in **Xiliang** `[SAN004 p.111]`.",
+      "x": 870,
+      "y": 420,
+      "width": 335,
+      "height": 330
+    },
+    {
+      "id": "d2_br",
+      "type": "text",
+      "text": "### Disasters & Harvests `[ROM/Data]` `[SAN004s]`\n- Rolled in **Mar, Jun, Sep, Dec** `[ROM/Data]`.\n- **Rich Harvest:** `1.5×` `[SAN004s p.188]` vs `2.0×` `[US-Manual]`; **Poor Harvest:** `0.5×`.\n- **Flood/Typhoon:** Summer (Apr–Jun) only; **Dam ≥ 60** prevents on Yellow/Yangtze `[SAN004 p.41]`.\n- **Revolt:** Support `< 60` (`[SAN004s p.58]`: keep ≥70; `[SAN004]`: danger <50).",
+      "x": 1235,
+      "y": 420,
+      "width": 335,
+      "height": 330
+    },
+    {
+      "id": "grp_d3",
+      "type": "group",
+      "x": 1680,
+      "y": 40,
+      "width": 760,
+      "height": 740,
+      "color": "3",
+      "label": "3 · 455 OFFICERS, 24 SKILLS & 5-AXIS CHARACTER"
+    },
+    {
+      "id": "d3_top",
+      "type": "text",
+      "text": "### Roster, 5 Stats & Hidden Learning `[SAN004s]` `[ROM/Data]`\n- **455 Templates:** `76 Core` + `379 Extended` (454 SFC 1995 officers + Diao Chan ID 76). **Zhuge Liang: 21/24 skills**; **Xiahou Mao (ID 110): 0 skills**; **Bolt (`落雷`): 0 starting holders** `[SAN004s p.134, 228]`.\n- **5 Fixed Stats:** `LDR, WAR, INT, POL, CHR` never grow; item bonuses can display >100 (e.g. Cao Cao POL 102, Guan Yu WAR 104).\n- **Skill Learning (`[ROM/Data]`):** Civil/Battle hidden XP hits **250 pts** → **30%/mo** chance; Sima Hui/Xu Shao **10%/visit**.\n- **Custom Officers:** max **108** (8 rulers + 100 officers), **70 bonus pts**, **1/1000** super officer `[SAN004s p.228]`.",
+      "x": 1710,
+      "y": 100,
+      "width": 700,
+      "height": 290,
+      "color": "3"
+    },
+    {
+      "id": "d3_bl",
+      "type": "text",
+      "text": "### 5-Axis Personality & Affinity Wheel `[ROM/Data]`\n- **Affinity (`相性` 0..149 ring):** Cao `25–30`, Liu `75`, Yuan `101`, Sun `125`, Dong `0–4`, Lu Bu `12–14` `[SAN004s p.67]`.\n- **Hidden Axes:** Ambition `0..15`, Honour `0..15`, Calm `0..7`, Bravery `0..7`.\n- **Blood Ties (`血縁`):** Relatives of ruler **never betray** regardless of loyalty `[SAN004s p.234]`.\n- **Loyalty ≥ 80** is safe; injury heals in `≤7 mos` (or `1 mo` with medical book).",
+      "x": 1710,
+      "y": 420,
+      "width": 335,
+      "height": 330
+    },
+    {
+      "id": "d3_br",
+      "type": "text",
+      "text": "### 6 Stations (`身分`) & 15 General Titles `[US-Manual]`\n- **Ruler:** uses ALL skill-gated cmds free.\n- **Governor** (30g): 1/vassal city, auto-CiC.\n- **Advisor** (30g): `INT > 90 & POL > 80`; enables battle traps.\n- **Civil Officer** (25g): `POL > 85`.\n- **Marshal** (25g): `LDR+WAR ≥ 150`; **+10 stamina/day** in war (ordinary +5) `[SAN004s p.186]`; eligible for 15 Han/Wei titles (`命名`).",
+      "x": 2075,
+      "y": 420,
+      "width": 335,
+      "height": 330
+    },
+    {
+      "id": "grp_d4",
+      "type": "group",
+      "x": 2520,
+      "y": 40,
+      "width": 760,
+      "height": 740,
+      "color": "4",
+      "label": "4 · DIPLOMACY, HOSTILITY, ESPIONAGE & EXILE"
+    },
+    {
+      "id": "d4_top",
+      "type": "text",
+      "text": "### Hostility (`敵對心 0..100`) & 6-Scenario Matrices `[SAN004 pp.48–55]`\n- **Directed values** (game shows enemy→you only); all **6 opening matrices** (S1: 18 rulers/306 values … S6: 3 rulers/6 values) stored verbatim in `00_KOEI_ROTK4_Master_Bible.md`.\n- **Deltas (`SAN004 p.55`):** Ally signed `−20/−20` · Break/Attack ally `+20` (`+10` if ≥60) · Failed Threat `+5/+15` · Execute POW `+6` · Jail `+4` · Recruit `+2` · Failed Arson `+4..+10` · Failed Snoop `+4..+8` · Joint agreed `−5` / no-show `+15`.",
+      "x": 2550,
+      "y": 100,
+      "width": 700,
+      "height": 290,
+      "color": "4"
+    },
+    {
+      "id": "d4_bl",
+      "type": "text",
+      "text": "### Negotiation Gold Values & Espionage `[SAN004s]`\n- **Gold eq.:** Rice `0.2g`, XBow `15g`, StrX `25g`, AutoX `35g`, Horse `20g`, Ram `2,500g`, Catapult `3,500g`, Seal/MedBook `9,000g`, other treasure `Loyalty×300g`.\n- **Spy (`密偵`):** 6 mos; POL 96 sees all in mo 1, POL 36 in mo 6.\n- **Hide (`埋伏`):** Loyalty **≥95**, 1/city, reports every 2 mos, brings 1,000 troops on Betray; **hiding Advisor/Civil strips post with 0 loyalty loss** `[SAN004s p.175]`.",
+      "x": 2550,
+      "y": 420,
+      "width": 335,
+      "height": 330
+    },
+    {
+      "id": "d4_br",
+      "type": "text",
+      "text": "### Plots & Exile (`放浪`) `[US-Manual]` `[SAN004s]`\n- **Bribe (`作敵`) & Rebel (`駆虎`):** target loyalty `≤70`, envoy `CHR ≥90`; Bribe expires after 3 mos without war `[SAN004s p.156]`.\n- **Exile (`放浪`):** abandon all cities; only **home-city officers** follow.\n- **5 Exile Cmds:** `Move (移動)`, `Recruit (登用)`, `Plead (援助)`, `Settle (旗揚 — empty city only)`, `Rumors (噂)`.",
+      "x": 2915,
+      "y": 420,
+      "width": 335,
+      "height": 330
+    },
+    {
+      "id": "grp_d5",
+      "type": "group",
+      "x": 0,
+      "y": 860,
+      "width": 760,
+      "height": 740,
+      "color": "5",
+      "label": "5 · 43 CITIES, 6 SCENARIOS, 78 ROUTES & 15 CASTLE RULES"
+    },
+    {
+      "id": "d5_top",
+      "type": "text",
+      "text": "### 43 Cities × 6 Scenarios (`SAN004s pp.256–267`) `[SAN004s]`\n- **S1 (189/12):** 18 rulers, 17 vacant, 355,200 troops · **S2 (194/11):** 16 rulers, 18 vacant, 311,000 troops.\n- **S3 (201/10):** 8 rulers, 9 vacant, 378,100 troops · **S4 (208/09):** 10 rulers, 8 vacant, **559,700 troops** (peak; Xiangyang 38,200).\n- **S5 (221/04):** 3 rulers, 3 vacant, 517,700 troops · **S6 (235/02):** 3 rulers, 3 vacant, 430,900 troops.\n- **Vacant cities:** `100g, 300 rice, 0 troops, 3 horses` (S1–4) or `5–10 horses` (S5–6). **78 verified routes** connect all 43 cities.",
+      "x": 30,
+      "y": 920,
+      "width": 700,
+      "height": 290,
+      "color": "5"
+    },
+    {
+      "id": "d5_bl",
+      "type": "text",
+      "text": "### 15 Castle Architecture Rules `[SAN004]` `[ROM/Data]`\n- **1 gate per city**, straight wall across frame, **0 granaries/palaces**.\n- **Gate Defense `60..140`** fixed (refills 100% post-war); Luoyang **130** `[SAN004s]` vs **150** `[Windows/PC/WPK]`.\n- **13 Hall Cities:** 7 great (2-story; Luoyang & Chang'an 5-bay imperial) + 6 small (1-story 3-bay); 11 raised gate blocks; 8 tall walls (`2×` gate).\n- **Ratings (`SAN004s`):** 8 `優` · 28 `良` · 7 `可`.",
+      "x": 30,
+      "y": 1240,
+      "width": 335,
+      "height": 330
+    },
+    {
+      "id": "d5_br",
+      "type": "text",
+      "text": "### 45 Field Battlefields (`G1..G16` + `H1..H29`) `[SAN004s]`\n- **16 Generic Maps (`G1..G16`)** + **29 Named Maps (`H1..H29`)** selected strictly by `Attacker → Defender` city pair.\n- **7 Fortified Passes (Field battles — NO Rams/Catapults!):** Hulao **200**, Tong **190**, Hu **160**, Jiange **160**, Wu **150**, Yangping **150**, Mianzhu **140** `[SAN004s p.116]`.\n- **3 Naval Maps:** Red Cliffs (`H10`), Ruxukou (`H8`), Yiling (`H23`).",
+      "x": 395,
+      "y": 1240,
+      "width": 335,
+      "height": 330
+    },
+    {
+      "id": "grp_d6",
+      "type": "group",
+      "x": 840,
+      "y": 860,
+      "width": 760,
+      "height": 740,
+      "color": "6",
+      "label": "6 · FIELD, SIEGE, NAVAL, PASS & DUEL COMBAT"
+    },
+    {
+      "id": "d6_top",
+      "type": "text",
+      "text": "### 3-Stage War, 6-Neighbor Grid & Supply `[US-Manual]` `[SAN004s]`\n- **Stages:** Field (`野戦`) / Naval (`海戦`) → Siege (`攻城戦`) → Final Battle (`最終決戦`: Soldiers or 1/3/5 Duels).\n- **Grid:** 16×16 px squares **staggered by 8 px every 2nd col = 6 neighbors/tile** (2-step cols `3–4–5–4–3`) `[SNES/SFC]` `[Windows/PC/WPK]`.\n- **30-Day Limit** → Extended War (`長期戦`); Defender acts first (order 1–6); Enemy unit info costs **100g/day**.\n- **Army & Food:** `1–5 regular (≤10 officers) + 1–3 joint/relief (≤5)`; **10 food / 100 men / 30 days** (`10k men = 1,000 food`) `[SAN004s p.59]`.",
+      "x": 870,
+      "y": 920,
+      "width": 700,
+      "height": 290,
+      "color": "6"
+    },
+    {
+      "id": "d6_bl",
+      "type": "text",
+      "text": "### Mobility, Terrain & Combat Multipliers `[SAN004s]`\n- **Foot/Bow Mobility (5–12):** Train (`≤30:6, 31–50:7, 51–70:8, 71–90:9, 91+:10`) + Morale (`≤30:-1, 31–60:0, 61–90:+1, 91+:+2`); Cav **15**, Ship **12**, Siege **6**.\n- **Tile Cost / Effect:** Road/Plain/Wall `3/6`, Forest/Ladder `4/5`, Swamp `5/5`, Mtn `4–5/9–13`, River `7/4` (Naval `3/6`).\n- **Multipliers:** Group (`LDR>70`) `1.5×`; Land Skill `+50%`; Naval Skill **`300%`**; Ram/Catapult `3–4×` vs gate; Auto-XBow `~2×`; Fire Arrows `1–8` shots by Train; Bolt **90% loss (70/30 enemy/own)**.",
+      "x": 870,
+      "y": 1240,
+      "width": 335,
+      "height": 330
+    },
+    {
+      "id": "d6_br",
+      "type": "text",
+      "text": "### Traps, Siege & Automatic Duels `[US-Manual]` `[SAN004s]`\n- **Traps (Advisor req.):** Pitfalls by INT `90–93:2, 94–97:3, 98–99:4, 100:5` + **7 Hay bundles** `[SAN004s p.61]`.\n- **Siege:** Defender has **no Cavalry**; `Repair` (Infantry, low %), `Boulder` (`>80` stam, `≥1k` men, `1/6` max `5k`), `Taunt` (50/50), `Lies`.\n- **Duels:** Auto-played, 0 stamina = loss; SFC hidden Power: **Lu Bu +16, Zhao Yun +7**; beating sole officer wipes unit `[SAN004s p.56]`.",
+      "x": 1235,
+      "y": 1240,
+      "width": 335,
+      "height": 330
+    },
+    {
+      "id": "grp_d7",
+      "type": "group",
+      "x": 1680,
+      "y": 860,
+      "width": 760,
+      "height": 740,
+      "color": "2",
+      "label": "7 · 4 HISTORICAL EVENTS, 24 TREASURES, 8 TRAVELERS & 4 TRIBES"
+    },
+    {
+      "id": "d7_top",
+      "type": "text",
+      "text": "### 4 Hidden Historical Events (Historical Mode Only) `[SAN004s pp.5–15]`\n1. **Anti-Dong Zhuo Coalition (Feb 190, S1):** Dong in Luoyang (`≥3` cities, Li Ru, Lu Bu, Hua Xiong); Cao + `≥2` others alive; 75% join rate (w/ Yuan Shao: 3 yrs & 100 hostility; w/o: 1 yr & 75).\n2. **Diao Chan Chain (S1–3):** Player = Dong Zhuo w/ Lu Bu & Wang Yun (3 monthly stages → Dong dies, faction collapses).\n3. **Three Visits (Dec 207 / Jan 208, S1–3):** Liu Bei holds **Xinye only** (Guan, Zhang, Sun Qian, Advisor Xu Shu), Cao in Xuchang.\n4. **Emperor Ascension (<234):** `≥22` cities incl. Luoyang, Ruler in Luoyang, **Genuine Jade Seal** (refuse → lose seal, `CHR +~15`).",
+      "x": 1710,
+      "y": 920,
+      "width": 700,
+      "height": 290,
+      "color": "2"
+    },
+    {
+      "id": "d7_bl",
+      "type": "text",
+      "text": "### 24 Treasures + Counterfeit Seal (`偽玉璽`) `[SAN004s]`\n- **14 Weapons** (`+2..+10` WAR; Sword of Trust `+10`, Luminous `+9`, Seven Stars `+8`, Lunar Spear `+7`, Black Dragon `+6`, Cobra `+5`).\n- **6 Books:** Sun Tzu (`+5 INT/+8 POL`), Meng De (`+3/+5`), Way of Peace (`+2 INT, Wind`), Book of Magic (`+2 INT, Weather`), 2 Healing Books.\n- **3 Horses** (guaranteed retreat) + **Jade Seal** (`LDR & CHR = 100`).\n- **Fake Seal (`偽玉璽`):** `+0` stats, cannot crown, still worth **9,000g** in diplomacy!",
+      "x": 1710,
+      "y": 1240,
+      "width": 335,
+      "height": 330
+    },
+    {
+      "id": "d7_br",
+      "type": "text",
+      "text": "### 8 Travelers (`旅人`) & 4 Tribes (`外族`) `[SAN004s]`\n- **8 Travelers (1 visit/mo; Ruler must visit for books):** Sima Hui & Xu Shao (10% skill), Hua Tuo & Gan Ji (heal/books), Zuo Ci (Book of Magic), Guan Lu & Pu Jing (lifespan), Ma Jun (+Tech); also expose fakes/moles.\n- **4 Tribes (24 officers; Shanyue has 0 named):** Wuhuan (`189–207`, 3), Qiang (`189+`, 5), Shanyue (`189+`, 0), Nanman (`208+`, 16). Never occupy cities; ~20% chieftain capture rate.",
+      "x": 2075,
+      "y": 1240,
+      "width": 335,
+      "height": 330
+    },
+    {
+      "id": "grp_d8",
+      "type": "group",
+      "x": 2520,
+      "y": 860,
+      "width": 760,
+      "height": 740,
+      "color": "1",
+      "label": "8 · 25 BGM, 25 SFX, AUDIO RULES & ROM END RATING"
+    },
+    {
+      "id": "d8_top",
+      "type": "text",
+      "text": "### Soundtrack (Jun Nagao / Kunio Kubota) — 25 BGM `[SNES/SFC]` `[PS1/Saturn]`\n- **Map = Power Size, NOT Season (0 seasonal tracks):** Wandering (`流茫`) → Small (`決起`) → Medium (`薫風`, ~2 cities) → Large (`翠漣`, 9–25 cities) → Emperor/Dominant (`蒼天`, Emperor or 20–38 cities). Switches on city capture.\n- **Field Battle = 3 Dynamic States:** Normal (`闘野`), Advantage (`炎馬`), Disadvantage (`暗河`).\n- **Dedicated:** Naval (`海神`), Siege (`龍砦`), Duel (`散華` + 4s SNES win jingle / Saturn `CAST` Rock), Victory/Defeat, Council (`酔月`), Recruit (`竹仙`), Diplomacy (`紫燕宮`), Tribe (`瑠璃城`), Diao Chan (`貂蝉`), Good (`春陽`), Bad (`凶夢`), Death (`葬送`), Pre-End (`花宴`), Ending (`光の地平`).",
+      "x": 2550,
+      "y": 920,
+      "width": 700,
+      "height": 290,
+      "color": "1"
+    },
+    {
+      "id": "d8_bl",
+      "type": "text",
+      "text": "### 25 SFX & Platform Audio Split `[ROM/Data]` `[PS1/Saturn]`\n- **25 SFX (`AudioManager.SFX`):** `click`, `error` (`ペッペブゥ`), `turn`, `sword_1..3`, `arrow_1..2`, `fire`, `victory`, `defeat`, `charge`, `gate`, `boulder`, `march`, `thunder`, `drum`, `plot`, `foiled`, `rout`, `climb`, `douse`, `horse`, `oars`, `repair`.\n- **CDs:** `KECH-1057` (Budapest Orch, 11 trk), `KECH-1075` (Synth, 25 trk), `KECH-1079` (Vol.12 SFC, 24 trk).\n- **SNES 20-trk rip** omits 5 cues (Council/Tribe/Diao Chan/Good/Bad) present on Vol.12 CD.",
+      "x": 2550,
+      "y": 1240,
+      "width": 335,
+      "height": 330
+    },
+    {
+      "id": "d8_br",
+      "type": "text",
+      "text": "### Win/Loss & SNES ROM Rating `[ROM/Data]`\n- **Win:** All **43 cities** (no time limit). **Lose:** Ruler dies (natural only after age 50) with no heir.\n- **Tiers:** `<40` Terrible · `40–59` Poor · `60–79` Average · `≥80` **Superb**.\n- **Points:** Speed (`<5y:+25` … `<25y:+5`), Avg City Quality (`≥600:+25` … `≥200:+5`), `+5` each for `≥430k` troops, `≥7` siege engines, `≥20` POWs, `≥120` officers, `≥70` avg loyalty, `+5`/learned skill on hidden special officer.",
+      "x": 2915,
+      "y": 1240,
+      "width": 335,
+      "height": 330
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge_file_00_d1",
+      "fromNode": "file_00",
+      "fromSide": "bottom",
+      "toNode": "grp_d1",
+      "toSide": "top",
+      "color": "1"
+    },
+    {
+      "id": "edge_file_00_d2",
+      "fromNode": "file_00",
+      "fromSide": "bottom",
+      "toNode": "grp_d2",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "edge_file_02_d3",
+      "fromNode": "file_02",
+      "fromSide": "bottom",
+      "toNode": "grp_d3",
+      "toSide": "top",
+      "color": "3"
+    },
+    {
+      "id": "edge_file_00_d4",
+      "fromNode": "file_00",
+      "fromSide": "bottom",
+      "toNode": "grp_d4",
+      "toSide": "top",
+      "color": "4"
+    },
+    {
+      "id": "edge_file_01_d5",
+      "fromNode": "file_01",
+      "fromSide": "bottom",
+      "toNode": "grp_d5",
+      "toSide": "top",
+      "color": "5"
+    },
+    {
+      "id": "edge_file_00_d6",
+      "fromNode": "file_00",
+      "fromSide": "bottom",
+      "toNode": "grp_d6",
+      "toSide": "top",
+      "color": "6"
+    },
+    {
+      "id": "edge_file_02_d7",
+      "fromNode": "file_02",
+      "fromSide": "bottom",
+      "toNode": "grp_d7",
+      "toSide": "top",
+      "color": "2"
+    },
+    {
+      "id": "edge_file_00_d8",
+      "fromNode": "file_00",
+      "fromSide": "bottom",
+      "toNode": "grp_d8",
+      "toSide": "top",
+      "color": "1"
+    },
+    {
+      "id": "edge_hub_00_01",
+      "fromNode": "file_00",
+      "fromSide": "right",
+      "toNode": "file_01",
+      "toSide": "left",
+      "label": "Maps & 43 Cities"
+    },
+    {
+      "id": "edge_hub_01_02",
+      "fromNode": "file_01",
+      "fromSide": "right",
+      "toNode": "file_02",
+      "toSide": "left",
+      "label": "455 Officers & Items"
+    },
+    {
+      "id": "edge_d1_d2",
+      "fromNode": "grp_d1",
+      "fromSide": "right",
+      "toNode": "grp_d2",
+      "toSide": "left",
+      "label": "Jan/Jul Tax & Seasons"
+    },
+    {
+      "id": "edge_d2_d3",
+      "fromNode": "grp_d2",
+      "fromSide": "right",
+      "toNode": "grp_d3",
+      "toSide": "left",
+      "label": "POL & Skills"
+    },
+    {
+      "id": "edge_d3_d4",
+      "fromNode": "grp_d3",
+      "fromSide": "right",
+      "toNode": "grp_d4",
+      "toSide": "left",
+      "label": "Affinity & Loyalty"
+    },
+    {
+      "id": "edge_d5_d6",
+      "fromNode": "grp_d5",
+      "fromSide": "right",
+      "toNode": "grp_d6",
+      "toSide": "left",
+      "label": "45 Maps & Gates"
+    },
+    {
+      "id": "edge_d6_d7",
+      "fromNode": "grp_d6",
+      "fromSide": "right",
+      "toNode": "grp_d7",
+      "toSide": "left",
+      "label": "Treasures & Tribes"
+    },
+    {
+      "id": "edge_d7_d8",
+      "fromNode": "grp_d7",
+      "fromSide": "right",
+      "toNode": "grp_d8",
+      "toSide": "left",
+      "label": "Emperor BGM & Rating"
+    }
+  ]
+}
