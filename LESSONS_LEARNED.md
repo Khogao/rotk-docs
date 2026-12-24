@@ -182,3 +182,32 @@ Tài liệu tổng hợp toàn bộ các lỗi kỹ thuật, thẩm mỹ, UX và
 5. **Thu nhỏ, làm mờ tranh:** cái chính vẫn phải nổi lên trước tiên.
 
 > Hệ quả áp dụng ngay (24/12/2026): xóa triệt để Kho Lương (`.granary`, `granary_1995.png`, `granaryCaptured`) khỏi mọi bản đồ vì bản 1995 không có công trình/ô kho lương trong cảnh trận; thay bằng cơ chế **Đội giữ lương (`兵糧部隊`)** trong dã chiến.
+
+---
+
+## 11. Bài học kinh nghiệm đối chiếu: Sai lầm các đợt trước vs Đợt build hôm nay (24–25/12/2026)
+
+| Khía cạnh | Sai lầm các lần trước | Đợt build hôm nay (`ca0265c`) |
+|---|---|---|
+| **Nguồn sự thật** | Code theo trí nhớ và tài liệu tóm tắt rời rạc, sửa tới đâu vá tới đó | Dựng trọn bộ **KOEI Master Encyclopedia & Obsidian Canvas** (`docs/obsidian_koei_master/`, 282 KB, đối chiếu `Windows/PC/WPK > SNES/SFC > PS1/Saturn > SAN004s`) rồi mới audit bằng **2 tác tử song song** → bắt trọn **18 lỗi P0** mà 185 test cũ bỏ sót |
+| **Kiến trúc & Hình ảnh trận** | Tự tưởng tượng công trình không có trong bản 1995 (Kho lương), dùng nhầm mái đình 5 gian Lạc Dương/Trường An, chỉ dựng 6 thành mẫu | Áp dụng **Quy tắc đọc tranh 5 bước**, xóa triệt để Kho lương (`granary_1995.png`, `.granary`, `granaryCaptured`), sửa ternary ngược để Lạc Dương (#15) & Trường An (#14) hiện đúng Phủ đường 5 gian, dựng trang **so sánh 3 bên KOEI 1995 vs Claude vs Gemini** cho đủ 43 thành |
+| **Quản lý phạm vi tính năng** | Giữ cả chế độ **Real 3D SceneKit** "cho có" dù không chơi, làm phân tán code, test và UI | Dứt khoát gỡ sạch `Battle3DView.swift` & `Battle3DTextureLab.swift` (`-905` dòng), dồn 100% lực cho **2.5D vẽ tay**, nâng cấp icon thành Hán triều (`HanPagodaRoof`, lầu thành, châu mai, cổng vòm) và **cờ quan chủ to gấp đôi** (`34×24`) |
+| **Độ chính xác nhân vật & dữ liệu** | Tin vào comment/label sẵn có, không kiểm chứng phân phối thật | Audit sâu 455 tướng vs 181 chân dung → bắt lỗi hash `id &* 3 + birth` làm `ext_shu_02.png` mới vẽ bị **0% sử dụng**, 7 học giả/vua trẻ mang râu trắng 70 tuổi, hoạn quan Hoàng Hạo có râu xồm, Tôn Tú (`584`) thiếu `bloodGroup = 3`, `scenarioPostsById` **chưa hề được nối** (gãy S3 *Tam Cố Mao Lư* & trống tướng S5/S6) |
+| **Vật lý & Luật chơi 1995** | Viết hàm xong tưởng đã hoạt động (`extra` cộng dồn phó tướng luôn = 0, `takeCaptive` không đổi tên/chỉ số phó tướng, `minTech` đảo ngược, trần dân 750k làm sụt dân Lạc Dương, dùng chỉ số thô bỏ qua bảo vật/chấn thương) | Sửa trực tiếp gốc rễ từng công thức & kiểm tra chéo bằng `Gói 8` (`10/10 true`), `Siege AI 40 trận` (`28/40 avgGateDay=4.5 \| 15/40`), `Soak 6×48 tháng` và `Soak 15 năm (S1/S4 × 180 tháng)` |
+| **Cổng QA & Phát hành tài liệu** | Chốt xong sớm khi guide vẫn còn ảnh/chữ cũ và chưa kiểm tra thật trên iPhone | Cổng QA cứng 3 tầng (`--self-test` **`186/186`**, `--input-test` **`9/9`**, `qa_macos_app.py` **`10/10`, `0 @State`**), dọn sạch chữ `"Kho lương"` trong `rotk_gemini_2026_guide.html`, auto-host LAN iPhone (`8792` / `8795`) và push nhánh `gh-pages` (`1cc7141`) |
+
+### 6 bài học gốc rễ rút ra
+1. **Không có Master Bible thì audit chỉ là ảo tưởng:** Trước khi sửa game chiến thuật nhiều hệ thống như *Tam Quốc Chí*, phải tổng hợp trọn bộ bảng dữ liệu & ma trận nền tảng (`Windows > SNES > PS1`) thành một tài liệu chuẩn không bỏ sót. Rất nhiều lỗi chí mạng (`scenarioPostsById` không nối, trần dân `750.000`, `minTech` đảo ngược, `isAble` thiếu khóa kỹ năng) chỉ lộ ra khi so **từng dòng code** với **từng dòng luật gốc**.
+2. **Đừng tự tưởng tượng thay cho sách gốc KOEI 1995:** Cả "Kho lương trong thành" lẫn "mái đình Lạc Dương" đều sai vì đoán theo cảm giác. Mọi thành phần hình ảnh phải qua **5 bước đọc tranh** và đặt cạnh ảnh KOEI gốc trước khi chốt.
+3. **Tính năng không chơi thì không nên giữ trong app:** Chế độ Real 3D chiếm >900 dòng code, nhân đôi test, làm rối thanh công cụ nhưng trải nghiệm kém hơn bản 2.5D vẽ tay. Cắt bỏ đúng lúc giúp app sạch, nhẹ và tập trung chất lượng.
+4. **Đừng tin comment hay label test — hãy đo đầu ra thật:** Các bug như `extra` luôn bằng 0 (`units.first(where:)` không bao giờ tìm thấy phó tướng đã gộp vào `deputyIds`), `mix = id * 3 + birth` triệt tiêu `id` trong `mix % 3`, hay test nhãn `"180 portraits"` trong khi thực tế là `181` đều nằm ngay trong code chạy "xanh".
+5. **Test kiểm chứng phải mô phỏng đúng quy luật gốc:** Khi sửa `Gói 7` và `Gói 8`, test đã xác nhận đúng rằng Tào Tháo cầm *Trảo Hoàng Phi Điện* (`爪黄飛電`) **chặn đòn chém chết khi đấu tướng**, `scenarioPostsById` giữ tướng chưa ra đời lại cho `comeOfAgeInJanuary()`, và Liên Châu Nỏ cần `tech >= 450` + tướng có kỹ năng Chế Tạo.
+6. **Code và tài liệu phải đi chung một commit:** Khi gỡ Kho lương hay đổi sang 181 chân dung, 6 phẩm hàm, 15 tước hiệu, phải đồng thời sửa `rotk_gemini_2026_guide.html` và đẩy bản host LAN / `gh-pages` để người chơi/reviewer không đọc thông tin cũ.
+
+### Checklist bắt buộc cho các lần build tiếp theo
+- [ ] Đối chiếu thay đổi với `docs/obsidian_koei_master/` (ghi rõ nguồn `[Windows/PC/WPK]`, `[SNES/SFC]`, `[PS1/Saturn]`, `[SAN004s]`).
+- [ ] Mọi hình ảnh thành trì/chiến trường mới phải qua Quy tắc đọc tranh 5 bước & đặt cạnh bản KOEI 1995.
+- [ ] Kiểm chứng cả 2 chiều `effective*` stats, `deputyIds`, `landClass ?? unitClass`, `.storm` vs `.rain`, và trường hợp quân chủ tại vị.
+- [ ] Không giữ tính năng thử nghiệm nửa vời trên giao diện người chơi; bỏ hoặc ẩn rõ ràng.
+- [ ] Chạy đủ cổng QA: `bundle_app.sh` (`--self-test` 0 failed) + `--input-test` (`9/9`) + `qa_macos_app.py` (`10/10`, `0 @State`).
+- [ ] Đồng bộ guide HTML/Canvas nếu có thay đổi luật chơi hoặc đồ họa trước khi push.

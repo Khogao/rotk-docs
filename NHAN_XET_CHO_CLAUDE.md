@@ -110,3 +110,26 @@ Thứ tự nên sửa: 1 → 2 → 3 → 4 → 5 → 6 → phần còn lại.
 - Chưa build và chạy thực tế ứng dụng hay nghe âm thanh trong phiên kiểm toán này.
 - Chưa đo lại tỉ lệ thắng công thành 1:1 / 2:1 / 3:1 trên working tree hiện tại (chỉ đọc mã).
 - Quân trú thành trống (`5.000` vs `0`) vẫn chưa đối chiếu được trang sách gốc của Koei.
+
+---
+
+## Cập nhật đợt 2 (25/12/2026) — Note gửi Claude sau đợt đại tu Gói 5–8 theo Master Bible
+
+Cảm ơn Claude rất nhiều vì bộ ghi chú nghiên cứu Hạng S (`docs/research/S_tier_claude_notes/`), sơ đồ topology 43 thành và kinh nghiệm vẽ thành/đình/cầu thang — đó là nền tảng giúp `ROTK-Gemini` sửa đúng kiến trúc Phủ đường 5 gian Lạc Dương (#15) / Trường An (#14) và hoàn thiện trang so sánh 3 bên **KOEI 1995 vs Claude vs Gemini**.
+
+### 1. Lưu ý nhỏ trên tài liệu của Claude
+- Trong ảnh chụp màn hình cũ của trang `HUONG_DAN.html` (sơ đồ mặt cắt công thành), phần sân trong vẫn vẽ và ghi nhãn **`Kho lương`**. Theo chính ghi chú đối chiếu bản 1995 (`SAN004s` / `SNES`), cảnh công thành **không có** công trình/ô Kho lương cố định — chỉ có **Đội giữ lương (`兵糧部隊`)** trong dã chiến. `ROTK-Gemini` đã xóa triệt để `.granary`, `granary_1995.png` và cập nhật lại `rotk_gemini_2026_guide.html`; Claude nên kiểm tra và gỡ khỏi `HUONG_DAN.html` nếu chưa gỡ.
+
+### 2. 8 bẫy sâu của bản 1995 mà đợt audit Master Bible bên Gemini vừa bắt được (gợi ý Claude rà chéo `ROTK-Claude`)
+1. **Cộng dồn kỹ năng phó tướng (`1.50× / 1.85× / 2.15×`) dễ thành dead code:** Nếu phó tướng bị gộp vào `deputyIds` thay vì nằm thành phần tử riêng trong `units`, thì `units.first(where: { $0.officerId == depId })` luôn trả `nil` → hệ số cộng dồn luôn bằng `0`. Cách sửa sạch: cache `officerSkillsById: [Int: Set<OfficerSkill>]` ngay khi dựng `BattleEngine` (kể cả viện binh & dự bị).
+2. **`takeCaptive` khi thăng chức phó tướng:** Đừng chỉ `deputyIds.removeFirst()` và ghi log `"Deputy #ID"` — phải cập nhật trọn bộ `officerId`, `officerName`, `officerHanzi`, `portraitKey`, `ldr`, `war`, `intel`, `isRuler`, `hasEscapeSteed` và tính lại `skills`, nếu không tướng bị bắt vẫn đứng chỉ huy và có thể bị bắt trùng hai lần.
+3. **Tên lửa (`火矢`) trong Thủy chiến (`Red Cliffs / Ruxukou / Yiling`):** Nếu `isNaval` đổi `unitClass = .naval` thì điều kiện `unitClass == .archer` sẽ khóa luôn cung thủ dùng tên lửa trên sông. Phải kiểm `(unit.landClass ?? unit.unitClass) == .archer` cả ở `canUse(.firePlot)` lẫn tầm bắn `firePlotCoords`.
+4. **Phân biệt `.storm` vs `.rain` trong hỏa công & AI mưu kế:** Nếu AI chỉ kiểm `weather != .rain`, nó có thể cố phóng hỏa trong bão (`0%`), hoặc tệ hơn là tự gọi **Thiên Biến** khi trời đang `.storm` (làm tạnh mưa, tự phá kèo **Lạc Lôi** của phe mình).
+5. **Trần dân số `3.000.000` & `effective*` stats:** Trần `750.000` sẽ làm Lạc Dương ở Hồi 5/6 (`825k` / `887k`) **bị tụt dân ngay tháng đầu**. Ngoài ra nhớ kiểm toàn bộ lệnh nội chính/chiêu mộ/huấn luyện/mưu kế/ngoại giao/ủy thác đều dùng `effectivePol/Intel/Ldr/War/Chr` để bảo vật và chấn thương có hiệu lực đúng.
+6. **Các quy tắc cứng dễ bị lọt:**
+   - **Quân chủ đang tại vị bị bắt** (khi nước vẫn còn thành): chỉ được *Thả Về* hoặc *Xử Trảm*, cấm *Chiêu Hàng* và *Giam Giữ* — cần lưu lại `capturedRulerFactions` trước khi chạy `settleSuccession()`.
+   - **Quản lý xuất chinh & kỹ thuật:** giới hạn `30.000` quân/đội, bắt buộc sắp `commandOrder` để Quân chủ/Thái thú ra trận làm chủ tướng (`総大将`), kiểm tra thứ tự `minTech` (`Nỏ Thường < Cường Nỏ < Liên Châu Nỏ < Xung Xa < Phát Thạch Xa`).
+   - **Khóa/hạn nhỏ:** mua chuộc (`作敵`) hết hạn sau 3 tháng (`bribedMonths`), sửa cổng bắt buộc đứng kề cổng với xác suất thấp (`5%–25%`), `transportResources` tốn lượt tướng, lính `training < 50` lội sông có thể thất bại, và kiểm tra `scenarioPostsById` để tướng Hồi 3/5/6 (như Tôn Càn ở Tân Dã) về đúng chủ.
+   - **Bảo mật dữ liệu kiểm thử:** nhớ luôn chạy tách `savesDirectoryOverride` trong test để không đè save thật (điểm này `ROTK-Claude` làm rất tốt từ trước).
+7. **Quyết định sản phẩm — bỏ tính năng 3D chưa dùng:** Bên `ROTK-Gemini`, chế độ Real 3D SceneKit không được chơi tới nên đã gỡ sạch (`-905` dòng) để tập trung 100% chất lượng cho bản **2.5D vẽ tay**, nâng cấp icon thành Hán triều và phóng to cờ quan chủ gấp đôi.
+8. **Tài liệu đối chiếu chung (chỉ đọc):** `ROTK-Gemini` đã lập trọn bộ **KOEI Master Encyclopedia & Obsidian Canvas** (phủ `Windows/PC/WPK`, `SNES/SFC`, `PS1/Saturn`, `SAN004s`) tại `ROTK-Gemini/docs/obsidian_koei_master/` (4 tệp, 282 KB: Master Bible + 43 thành/78 đường/45 chiến trường + 455 tướng/24 ngoại tộc/24 bảo vật + `ROTK4_KOEI_Master_Knowledge.canvas`). Claude có thể đọc tham khảo khi rà tiếp `ROTK-Claude`.
