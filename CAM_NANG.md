@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="../Assets/Images/title_bg.png" alt="Cẩm Nang Tam Quốc Chí — ROTK-Gemini v9.0.0" width="100%" />
+<img src="../Assets/Images/title_bg.png" alt="Cẩm Nang Tam Quốc Chí — ROTK-Gemini v9.3.0" width="100%" />
 
-# Cẩm Nang Tam Quốc Chí — Xích Bích Hỏa Công (`v9.0.0`)
+# Cẩm Nang Tam Quốc Chí — Xích Bích Hỏa Công (`v9.3.0`)
 
 *Cẩm nang tra cứu trực quan dành cho `ROTK-Gemini` (macOS Apple Silicon). Mở bản đồ họa tương tác đầy đủ tại:*
-**[📘 Sách Hướng Dẫn Toàn Tập 2026](game_guide/rotk_gemini_2026_guide.html)** · **[📖 Cẩm Nang Gốc KOEI 1995 (10 Chương HD)](game_guide/koei_1995_guide_remake.html)** · **[📰 Sách In `SAN004s` Trọn Bộ 275 Trang](game_guide/san004s_1995_book_remastered.html)** · **[📜 275 Trang Scan + OCR](game_guide/san004s_1995_ocr_scan_remaster.html)** · **[🏯 So Sánh 43 Thành Trì](castle_comparison.html)** · **[🖥️ So Sánh 15 GUI](gui_comparison.html)**
+**[📘 Sách Hướng Dẫn Toàn Tập 2026](game_guide/rotk_gemini_2026_guide.html)** · **[📖 Cẩm Nang Gốc KOEI 1995 (10 Chương HD)](game_guide/koei_1995_guide_remake.html)** · **[🏯 So Sánh 43 Thành Trì](castle_comparison.html)** · **[🖥️ So Sánh 15 GUI](gui_comparison.html)** · **[📚 GitHub Pages Live](https://khogao.github.io/rotk-docs/)** · **[📝 Note Gửi Claude](NOTE_GUI_CLAUDE_v9.3.md)**
 
 </div>
 
 ---
 
-## 1. Tổng Quan & 6 Hồi Lịch Sử (Mở Màn Đúng Tháng SFC 1995)
+## 1. Tổng Quan & 9 Hồi Lịch Sử (6 Hồi Gốc SFC 1995 + 3 Hồi Mở Rộng WPK)
 
 | Chiến Lược Đồ 1995 (43 Thành) | Chọn 6 Hồi Lịch Sử (189–235) |
 |:---:|:---:|
@@ -27,6 +27,17 @@ Anh vào vai một quân chủ thời Tam Quốc với mục tiêu thu phục đ
 | 4 | **208 · Tháng 9** | 10 | 8 | Trước đại chiến Xích Bích (Tào Tháo **18 thành**, Lưu Bị giữ Giang Hạ) |
 | 5 | **221 · Tháng 4** | 3 | 3 | Ngụy (23 thành), Thục (6 thành), Ngô (11 thành) chia ba thiên hạ |
 | 6 | **235 · Tháng 2** | 3 | 3 | Thế chân vạc cuối đời — Tào Duệ, Lưu Thiện, Tôn Quyền |
+| 7 | **189 · Tháng 6** *(WPK)* | 3 | 2 | **Gian Hùng Đoạt Hán:** Tào Tháo xưng đế giữ 39 thành; Lưu Bị (`1`), Tôn Kiên (`37`) kháng Ngụy |
+| 8 | **190 · Tháng 5** *(WPK)* | 3 | 28 | **Tam Hùng Tranh Bá:** Tào / Lưu / Tôn mỗi phe 5 thành, 28 thành bỏ hoang |
+| 9 | **225 · Tháng 1** *(WPK)* | 4 | 0 | **Nam Man Vương Giáng Lâm:** Ngụy – Thục – Ngô + **Mạnh Hoạch & Chúc Dung** (`42, 37`) |
+
+**Tính năng mới từ `v9.1 → v9.3`:**
+- **Multi-Ruler Hotseat (`1–8` người chơi):** bấm nút `P1..P8` ở màn chọn thế lực; `endMonth()` luân phiên bàn giao lượt giữa các quân chủ còn sống và chạy **Thường trực (`Standing Duty`)** cho đủ mọi phe người chơi.
+- **Học Kỹ Năng chủ động (`修得 · 300v`):** chọn Sư phụ + Đệ tử cùng thành chưa ra quân trong *Nhân Sự* (chắc chắn lĩnh ngộ nếu Sư phụ `effectiveIntel ≥ 95`).
+- **Hiệp Đồng Công Thành Đa Thành (Ngày 2):** chọn thêm thành thứ 2 kề sát mục tiêu trong *Lập Kế Hoạch Xuất Chinh* để viện quân hội trận vào Ngày 2.
+- **Xuất kích qua cổng (Siege Sally-Out):** khi thủ thành, **Kỵ binh / Bộ binh / Cung thủ** có thể đi xuyên cổng còn nguyên ra ngoài đánh úp máy bắn đá / xe phá thành rồi rút vào trong.
+- **Phụ chú 43 thành cổ ↔ Trung Quốc hiện đại:** tra cứu trực tiếp tại tab **`43 Thành Trì`** trong Bách Khoa (`EncyclopediaView`).
+- **Bản trình duyệt độc lập (`ROTK-Web`):** [Khogao/ROTK-Web](https://github.com/Khogao/ROTK-Web) (`Vite + React 19 + Canvas 2D`, `12/12` test pass).
 
 **Người mới** nên bắt đầu từ Hồi 4 với Tào Tháo (18 thành) hoặc Hồi 5 với Tào Phi; **muốn thử thách** hãy chọn Lưu Bị ở Hồi 3 (Tân Dã) hoặc Hồi 4 (Giang Hạ).
 
@@ -39,7 +50,7 @@ Anh vào vai một quân chủ thời Tam Quốc với mục tiêu thu phục đ
 | <img src="game_guide/assets/season_spring_siege.jpg" alt="Mùa Xuân" width="210" /> | <img src="game_guide/assets/season_summer_siege.jpg" alt="Mùa Hạ" width="210" /> | <img src="game_guide/assets/season_autumn_siege.jpg" alt="Mùa Thu" width="210" /> | <img src="game_guide/assets/season_winter_siege.jpg" alt="Mùa Đông" width="210" /> |
 
 - **`1995` (Classic HD-2D):** Giao diện cổ điển, chiến trường 2.5D với **43 tòa thành độc bản 1 cổng** (`CastleSite` + `CastlePainter`) và **45 chiến trường dã chiến** (`FieldLayout` + `FieldPainter`), khung thoi đẳng cự khớp `0.00°`.
-- **`NEW+` (Editorial / Real 3D Metal):** Giao diện hiện đại, sa bàn 3D Metal nổi khối (hỗ trợ xoay nghiêng nhẹ `±4°`, kéo di chuyển và phóng to `1.0×–2.6×`), đấu tướng tương tác theo thế đánh.
+- **`NEW+` (Editorial HD-2D):** Giao diện hiện đại thống nhất **sa bàn 2.5D vẽ tay** *(đã gỡ chế độ Real 3D thử nghiệm ở `v9.1`)* với thang leo tường isometric khớp chính xác độ cao từng tòa thành, hỗ trợ kéo di chuyển, phóng to `1.0×–2.6×`, và đấu tướng tương tác theo thế đánh.
 - **Cảnh sắc 4 mùa (`BattleSeason`):** Cả bản đồ Trung Hoa lẫn 43 thành trì và 45 chiến trường tự đổi màu theo tháng (**Xuân** lộc non & hoa đào · **Hạ** xanh thẫm · **Thu** lúa chín & lá phong đỏ cam · **Đông** tuyết phủ phương Bắc; *An Định* luôn xanh cỏ đúng sách 1995, chỉ *Tây Lương* là cát sa mạc).
 
 ---

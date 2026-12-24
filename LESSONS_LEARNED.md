@@ -211,3 +211,14 @@ Tài liệu tổng hợp toàn bộ các lỗi kỹ thuật, thẩm mỹ, UX và
 - [ ] Không giữ tính năng thử nghiệm nửa vời trên giao diện người chơi; bỏ hoặc ẩn rõ ràng.
 - [ ] Chạy đủ cổng QA: `bundle_app.sh` (`--self-test` 0 failed) + `--input-test` (`9/9`) + `qa_macos_app.py` (`10/10`, `0 @State`).
 - [ ] Đồng bộ guide HTML/Canvas nếu có thay đổi luật chơi hoặc đồ họa trước khi push.
+
+---
+
+## 12. Kaizen & Findings (`v9.1.0 → v9.3.0`, 25/12/2026)
+
+- **State-machine bug ẩn sau test xanh (`Gói 10–12`):** 2 vòng `/gstack-review` độc lập bắt trọn các lỗi mà 188 test cũ không thấy: `decide(.execute)` gọi `settleSuccession()` quá sớm; thắng công thành xoá `isRuler` trước khi ghi `capturedRulerFactions`; `takeCaptive` ghi đè `officerId` bằng phó tướng gây đảo ngược `captiveAttackers`; `openCourt()` xoá `court.humanFactionIds`; điều kiện thắng Hotseat báo thắng sớm khi 100% phe còn sống là người chơi; và `Standing Duty` bỏ sót `P2..P8`.
+- **Thang leo tường isometric (`Gói 9`):** luôn lấy trực tiếp `CastleSite.screen(a, b, t)` thay vì hằng số hardcode để mọi độ cao tường (`imperial`/`normal`/`low`) và thành soi gương khớp tuyệt đối.
+- **Xuất kích qua cổng (Siege Sally-Out):** dùng cặp ô `(firstWalk-1, 7) ↔ (gateCol+1, 7)` đảm bảo Kỵ binh/quân thủ ra vào tự do qua cổng còn nguyên mà không chạm ô đình `(4,5)` hay dừng trên `.gate`.
+- **Bẫy React Web (`ROTK-Web`):** mutate object tại chỗ (`GameState`/`BattleState`) làm `useMemo`/`useEffect` bỏ qua vẽ lại canvas → truyền `rev` + `toSafeInt(n)` chống `NaN` + validator `isValidGameState` + cờ `exiledActedThisMonth`.
+- **Toolchain macOS:** sau khi Xcode cập nhật đòi đồng ý lại license, dùng `export DEVELOPER_DIR=/Library/Developer/CommandLineTools` cho `swift` và `git` và duy trì **`0 @State`**.
+- **Backlog đã chốt làm sau:** thêm tuỳ chọn kéo dài / tắt chết già cho toàn bộ tướng trong chế độ **Hư cấu (`Fictional`)**.

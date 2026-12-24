@@ -487,3 +487,23 @@
 | 23 | `sfx_horse` | `0.27` | Kỵ binh di chuyển / phi ngựa ra trận đơn đấu |
 | 24 | `sfx_oars` | `0.18` | Mái chèo di chuyển thuyền trong thủy chiến |
 | 25 | `sfx_repair` | `0.27` | Bộ binh phe thủ vá cổng thành (`修復`) |
+
+---
+
+## 11. Bảng Đối Chiếu Độ Hoàn Thiện Hiện Tại (`v9.3.0`, 25/12/2026)
+
+| # | Trụ cột Bách khoa KOEI 1995 | `ROTK-Gemini` App (`v9.3.0`) | `ROTK-Web` (`b2da879`) | Ghi chú |
+|---:|---|---:|---:|---|
+| 1 | Bản đồ 43 thành, 78 đường (156 hướng), 6 hồi gốc + 3 hồi WPK | **100%** | **95%** | App có đủ **9 kịch bản (6 gốc + 3 WPK S7/S8/S9)**; Web có đủ 6 hồi gốc |
+| 2 | 455 tướng, 24 skill, tính cách, tuổi/thọ, Học Kỹ Năng | **99%** | **84%** | App có `trainSkill` (`修得 · 300v`) + 4 Dị nhân tăng thọ `+5/+10`; TODO sau: tắt chết già ở `Fictional` |
+| 3 | Vòng lặp tháng, 4 mùa, thuế 1/7, dân trần 3M | **98%** | **88%** | Đủ thuế, mùa vụ, trần dân số, bỏ trốn tháng 1 |
+| 4 | Nội chính trần `2000`, Thương nhân, 3 cấp nỏ, Thường trực | **98%** | **78%** | App chạy Thường trực đủ `P1..P8` Hotseat; Web hỗ trợ 3 cấp nỏ |
+| 5 | Quân sự, Phó tướng, Tiếp tế 30 ngày, Hiệp đồng đa thành | **98%** | **82%** | App có Joint Attack Ngày 2; Web có phó tướng cộng dồn skill + chuyển pha bảo toàn phó tướng |
+| 6 | Ngoại giao, Đồng minh, Chuộc tướng, Gián điệp, Lưu vong | **98%** | **85%** | Cả 2 bản đều có Lưu vong (`放浪`, 1 lượt/tháng) & Chuộc tướng |
+| 7 | 4 Ngoại tộc (24 tướng), 8 Dị nhân, 24 Bảo vật, 6 Phẩm hàm, 15 Tước | **98%** | **85%** | Web đã nối đủ `visitSage` cho cả 8 Dị nhân |
+| 8 | 4 Sự kiện lịch sử ẩn (Điêu Thuyền 3 bước, Đổng Trác, Hiến Đế, Xưng Đế) | **95%** | **65%** | App đầy đủ, chặn sự kiện ở `Fictional` |
+| 9 | 43 Thành độc bản, 45 Chiến trường, 7 Ải, 3 Thủy chiến | **96%** | **72%** | App vẽ 43 thành độc bản + thang leo isometric chuẩn |
+| 10 | Chiến thuật Dã chiến → Công thành, Sally-Out, Đơn đấu | **96%** | **85%** | Cả 2 bản đều có **2 pha Dã chiến → Công thành** & **Siege Gate Sally-Out** |
+| 11 | Multi-Ruler Hotseat (`1–8`), Thắng/Thua, Kế vị, Chấm điểm SNES | **99%** | **82%** | App có Hotseat `1–8` người chơi (`court.humanFactionIds`), Web có AI đánh chiếm thành có chủ |
+| 12 | Âm nhạc & SFX (25 BGM + 25 SFX) | **100%** | **95%** | Đủ 25 BGM + 25 SFX theo ngữ cảnh |
+| — | **TỔNG ĐỘ CHUẨN KOEI 1995 (+WPK)** | **~98–99%** | **~85–88%** | App `193/0` self-test · Web `12/12` test (`1,312 expect()`) |
